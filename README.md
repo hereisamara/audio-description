@@ -12,6 +12,10 @@ Large inputs, generated videos, extracted frames, audio, model checkpoints,
 and work directories are intentionally excluded from Git. Upload those
 directly to Lanta storage instead.
 
+For YouTube links → Thai ASR, speaker turns, music labels, and SRT, see the
+[Mac and Lanta batch pipeline guide](docs/youtube-thai-pipeline.md). This
+optional ingestion stage downloads videos before offline model analysis.
+
 ## Pipeline
 
 ```text

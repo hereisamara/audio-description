@@ -859,6 +859,54 @@ The seven gaps from job `6694977` produce 12 initial windows under the
 useful cues added, false duplicates removed, cue conflicts, actual extra-call
 time, and peak GPU memory.
 
+## Thai ASR and YouTube batch pipeline (2026-12-06)
+
+The separate Thai audio runner uses Typhoon ASR Realtime through the
+`juti-ai/typhoon-asr-realtime-onnx` int8 conversion, sherpa-ONNX pyannote
+segmentation plus 3D-Speaker ERes2Net embeddings for speaker turns, and YAMNet
+for independent speech/music labels. The original AD pipeline is unchanged.
+
+On the matching 304.407-second Thai PBS chair-stretch video, the prior local
+reference test measured 8.00% corpus CER for Typhoon versus 66.48% for
+multilingual Faster-Whisper Small. Typhoon ASR decoded diarization chunks in
+2.397 seconds; diarization took 31.260 seconds. These are separate stages.
+The reference did not identify speakers, so speaker DER was not computed.
+
+The new `scripts/youtube_thai_pipeline.py` accepts repeated YouTube URLs, a
+links text file, or a local video. It downloads up to 720p by default, maintains
+per-video folders and a resumable manifest, extracts audio, runs the Thai
+stack, and exports neutral speaker-labeled Thai SRT. Download and analysis
+can run separately on Lanta transfer and compute nodes. The Slurm launcher is
+`scripts/submit_lanta_thai_audio.sh`; dependencies are specified in
+`environment-thai-audio.yml`. Deployment commands and required local model
+files are documented in `docs/youtube-thai-pipeline.md`.
+
+The 300.815-second lower-body warm-up audio was tested through the new local
+video path. Stage runtimes were 37.181 seconds for diarization, 2.849 seconds
+for ASR, and 1.516 seconds for YAMNet (41.546 seconds summed). It produced 39
+nonempty SRT cues and 2,224 transcript characters. Resume skipped the completed
+item, and successful analysis removed the extracted temporary WAV. The local
+four-test suite covers URL validation, neutral SRT export, downloader argument
+and output handling, and per-item failure isolation plus resume. Tests are
+rerun in the clean branch before publication.
+
+Four automatic clusters were returned for that video, but only two major
+clusters corresponded to coherent narrator/presenter content. One short
+cluster had no recognized text and another was a presenter fragment. Cluster
+counts therefore are not verified person counts. No matching reference was
+available for that video, so CER and speaker/music accuracy remain unmeasured.
+
+The branch includes the bilingual SRT exporter, which accepts supplied English
+translations. Its role labels are specific to the earlier exercise test; the
+batch pipeline uses neutral IDs. An offline English translation model has not
+been integrated. Model checkpoints, videos, and generated results are not
+committed and must be staged separately on Lanta.
+
+A live YouTube download test is pending a user-supplied URL; no Lanta Slurm
+execution has been performed here. The existing Mac Python 3.9 environment
+selected yt-dlp 2025.10.14; the new Python 3.11 environment supports current
+yt-dlp releases and includes Deno for YouTube challenge support.
+
 ## Next experiment order
 
 1. Run the updated event-aware pipeline on Lanta and inspect selected evidence,
