@@ -907,6 +907,15 @@ execution has been performed here. The existing Mac Python 3.9 environment
 selected yt-dlp 2025.10.14; the new Python 3.11 environment supports current
 yt-dlp releases and includes Deno for YouTube challenge support.
 
+### Six-video download batch prepared (2026-12-06)
+
+The six user-supplied YouTube URLs were saved as plain HTTPS URLs in
+`batches/youtube-2026-12-06.txt` for the existing `--links-file` download stage.
+The suggested fresh output directory is `outputs/thai-batch-02`. URL validation
+and uniqueness were checked locally; downloading these six videos on Lanta
+has not been performed from this Mac. After all downloads succeed, the batch
+manifest can be passed to the existing Slurm analysis launcher.
+
 ## Next experiment order
 
 1. Run the updated event-aware pipeline on Lanta and inspect selected evidence,
