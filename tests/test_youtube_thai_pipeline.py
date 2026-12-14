@@ -48,6 +48,18 @@ class YouTubePipelineTests(unittest.TestCase):
             self.assertIn('--no-playlist', cmd)
             self.assertEqual(item['video'], str(video.resolve()))
 
+    def test_subtitle_export_sorts_overlapping_split_turns(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            folder=Path(temporary)
+            (folder/'asr-typhoon.json').write_text(json.dumps({'segments':[
+                {'start':0,'end':29.5,'speaker':'SPEAKER_00','text':'first'},
+                {'start':29.5,'end':50,'speaker':'SPEAKER_00','text':'later'},
+                {'start':18,'end':19,'speaker':'SPEAKER_01','text':'overlap'},
+            ]}))
+            pipeline.export_subtitles(folder)
+            text=(folder/'thai.srt').read_text()
+            self.assertLess(text.index('overlap'),text.index('later'))
+
     def test_failed_batch_item_does_not_block_next_and_resume_skips_complete(self):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)

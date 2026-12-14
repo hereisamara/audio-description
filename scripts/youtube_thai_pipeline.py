@@ -106,7 +106,8 @@ def timestamp(seconds):
 
 def export_subtitles(folder):
     asr = json.loads((folder / 'asr-typhoon.json').read_text(encoding='utf-8'))
-    segments = [s for s in asr['segments'] if s['text'].strip()]
+    segments = sorted((s for s in asr['segments'] if s['text'].strip()),
+                      key=lambda s: (s['start'], s['end'], s['speaker']))
     blocks = [f"{i}\n{timestamp(s['start'])} --> {timestamp(s['end'])}\n"
               f"[{s['speaker']}] {s['text']}" for i, s in enumerate(segments, 1)]
     (folder / 'thai.srt').write_text('\n\n'.join(blocks) + '\n', encoding='utf-8')

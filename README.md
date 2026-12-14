@@ -16,6 +16,9 @@ For YouTube links → Thai ASR, speaker turns, music labels, and SRT, see the
 [Mac and Lanta batch pipeline guide](docs/youtube-thai-pipeline.md). This
 optional ingestion stage downloads videos before offline model analysis.
 
+For the prepared twelve-episode exercise dataset and AD/dialogue count report,
+see [the offline evaluation guide](docs/khayab-eval.md).
+
 ## Pipeline
 
 ```text

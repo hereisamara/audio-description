@@ -916,6 +916,46 @@ and uniqueness were checked locally; downloading these six videos on Lanta
 has not been performed from this Mac. After all downloads succeed, the batch
 manifest can be passed to the existing Slurm analysis launcher.
 
+### Twelve exercise episodes: local transcription and count report (2026-12-14)
+
+The prepared `khayab_eval` dataset was processed locally using the existing
+Typhoon ASR Realtime int8, sherpa-ONNX speaker diarization, and YAMNet stack.
+All twelve selected MP4s and mono 16 kHz WAVs were validated. The MP4 durations
+sum to 3,613.791 seconds (60.230 minutes). Decoded PCM extracted from every MP4
+exactly matched the corresponding supplied WAV; all twelve pairs passed.
+
+The run produced 349 nonempty transcript cues. Summed model-stage runtime was
+605.719 seconds on the Mac CPU with four requested threads. This excludes
+model initialization, metadata checks, report generation, and role review.
+There was no Lanta submission in this experiment.
+
+Complete ASR transcripts were reviewed by cue text and context, without audio
+verification. Provisional labels total 228 dialogue chunks, 106 source AD
+chunks, six mixed-role chunks, six uncertain chunks, and three likely duplicate
+fragments (recorded as other). All 349 review decisions are bound to exact ASR
+text in `annotations.tsv`; per-cue notes document uncertain/mixed/duplicate
+cases. Counts use nonempty ASR chunks, not manually segmented lines from a
+professional AD script. The screenshot's “Professional AD lines” field is
+therefore not ground truth; report as estimated AD segments until audio/source
+script verification. No CER or DER was measured without a matching reference.
+
+One metadata mismatch was observed: `gxECrbtVW10` is labeled in selected.tsv as
+stretching using stairs, but the transcript and a frame at 65 seconds show
+exercise on a bed. The paired WAV exactly matches the video audio. The supplied
+title was preserved and the mismatch flagged in the report.
+
+One ASR result contained overlapping split turns in nonchronological output
+order. Subtitle export now sorts by start/end/speaker before assigning cue
+indices; a regression test covers this case. Three additional tests cover role
+counting, stale annotation rejection, and duplicate annotation rejection.
+
+The reusable runner is `scripts/run_khayab_eval.py`, with
+`scripts/submit_lanta_khayab_eval.sh` for offline Lanta execution. See
+`docs/khayab-eval.md`. Local outputs are retained under
+`outputs/khayab-eval-12/`, including raw ASR, SRT, estimated role-specific SRTs,
+review labels, model/input provenance, and Markdown/TSV/JSON reports. Dataset,
+models, and generated outputs remain outside Git.
+
 ## Next experiment order
 
 1. Run the updated event-aware pipeline on Lanta and inspect selected evidence,
