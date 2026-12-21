@@ -2177,6 +2177,9 @@ AAC audio, narration captions and chapters, and the sample's two audio tracks.
 The review Docker image built successfully with its curated sample/catalog;
 the same browser check passed against the container and both native Python
 entry points. The final edit is 128 seconds at 1920×1080, approximately 10.7 MB.
+Published `codex/studio-demo-showcase` to GitHub and synchronized the showcase
+files into the shared checkout. GitHub connector PR creation returned 403
+(`Resource not accessible by integration`); the branch and assets are published.
 Remaining work: human wording/timing review and a same-profile repeated
 CPU/GPU experiment before asserting hardware speed or AD accuracy.
 
