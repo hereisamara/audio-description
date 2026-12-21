@@ -17,6 +17,8 @@ For YouTube links → Thai ASR, speaker turns, music labels, and SRT, see the
 
 ## Local Studio
 
+[![Animated Studio showcase: import, submit, inspect, review, compare, and export](docs/assets/studio-showcase.gif)](https://youtu.be/hk8OWsknyI0)
+
 **[▶ Watch AD Review Studio Demo · 1 min 51 s, 1080p](https://youtu.be/hk8OWsknyI0)**
 
 [Demo captions](docs/assets/studio-demo.vtt) ·

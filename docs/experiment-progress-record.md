@@ -2264,6 +2264,18 @@ GitHub's public Markdown API: it escapes the iframe as text rather than
 rendering a player. Unsupported iframe markup was therefore not added to the
 GitHub README. The showcase guide retains its detailed inspection images.
 
+#### Animated README showcase
+
+Created `docs/assets/studio-showcase.gif` from seven short excerpts of the
+published film: import, job submission, timeline, evidence, cue editor, job
+comparison, and export. The silent preview loops indefinitely and links to
+`https://youtu.be/hk8OWsknyI0` from the README and showcase guide. It is
+896×504, 10 fps, 143 frames / 14.3 seconds, and 4,444,828 bytes. Frames were
+visually sampled and decoded; palette optimization keeps the asset below
+5 MB. `scripts/make_studio_showcase_gif.py` reproduces the excerpt selection
+and enforces the size budget. Static README UI screenshots remain removed.
+The application and measured results are unchanged.
+
 ## Next experiment order
 
 1. Run the updated event-aware pipeline on Lanta and inspect selected evidence,
