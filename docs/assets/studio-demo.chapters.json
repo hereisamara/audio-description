@@ -1,162 +1,92 @@
 [
   {
-    "chapter": "Video to audio description.",
+    "chapter": "From video. To spoken context.",
     "start_seconds": 0,
-    "end_seconds": 7,
-    "capture": null,
-    "marker": null,
-    "voiceover": "From a video to an audio described experience. Review every stage in A D Review Studio."
+    "end_seconds": 6.58,
+    "voiceover": "A video tells a story. Audio description makes the visual details part of that story."
   },
   {
-    "chapter": "Start with a video",
-    "start_seconds": 7,
-    "end_seconds": 13,
-    "capture": "input",
-    "marker": "input-video",
-    "voiceover": "Import a video. Studio keeps the original soundtrack available for comparison."
+    "chapter": "Start with the source.",
+    "start_seconds": 6.58,
+    "end_seconds": 12.993,
+    "voiceover": "Start with a video. Keep the original soundtrack, and bring every step into one workspace."
   },
   {
-    "chapter": "Submit a job",
-    "start_seconds": 13,
-    "end_seconds": 19,
-    "capture": "input",
-    "marker": "submitter",
-    "voiceover": "Choose the compute device, inspect the available model profile, and submit a real job."
+    "chapter": "Run it on your compute.",
+    "start_seconds": 12.993,
+    "end_seconds": 20.773,
+    "voiceover": "Choose your compute device and submit a job. Studio shows the active model profile and tracks its progress."
   },
   {
-    "chapter": "Follow the job",
-    "start_seconds": 19,
-    "end_seconds": 24,
-    "capture": "start",
-    "marker": "real-job-running",
-    "voiceover": "Track the submitted job, then open its completed results."
+    "chapter": "Real run. Recorded time.",
+    "start_seconds": 20.773,
+    "end_seconds": 27.353,
+    "voiceover": "The processing wait is skipped here. This CPU run took four minutes, forty-four seconds."
   },
   {
-    "chapter": "284.16 seconds",
-    "start_seconds": 24,
-    "end_seconds": 29,
-    "capture": null,
-    "marker": null,
-    "voiceover": "The processing wait is omitted here. This CPU run took two hundred eighty four seconds."
+    "chapter": "One workspace. Every stage.",
+    "start_seconds": 27.353,
+    "end_seconds": 33.533,
+    "voiceover": "The finished run brings video, captions, and an inspectable timeline together."
   },
   {
-    "chapter": "Open the result",
-    "start_seconds": 29,
-    "end_seconds": 35,
-    "capture": "cpu",
-    "marker": "overview",
-    "voiceover": "The result opens with the source, the generated track, captions, and an inspectable timeline."
+    "chapter": "Find the right moment.",
+    "start_seconds": 33.533,
+    "end_seconds": 42.113,
+    "voiceover": "Move through shots and scene groups. Inspect the detected speech gaps to see where narration can fit."
   },
   {
-    "chapter": "Inspect shots",
-    "start_seconds": 35,
-    "end_seconds": 41,
-    "capture": "cpu",
-    "marker": "shots",
-    "voiceover": "Inspect detected shot boundaries. Each marker seeks to its source frame."
+    "chapter": "Every cue has a trail.",
+    "start_seconds": 42.113,
+    "end_seconds": 51.693,
+    "voiceover": "Open the selected frame, the prompt, and the model response. You can see the evidence behind each proposed description."
   },
   {
-    "chapter": "Review scenes",
-    "start_seconds": 41,
-    "end_seconds": 47,
-    "capture": "cpu",
-    "marker": "scenes",
-    "voiceover": "Scene groups combine shots using visual, audio, and transcript cues."
+    "chapter": "You make the final edit.",
+    "start_seconds": 51.693,
+    "end_seconds": 60.273,
+    "voiceover": "Review the draft against the picture. Adjust its wording and timing, with the preparation context close at hand."
   },
   {
-    "chapter": "Find narration space",
-    "start_seconds": 47,
-    "end_seconds": 53,
-    "capture": "cpu",
-    "marker": "speech-gaps",
-    "voiceover": "Dialogue intervals define narration gaps. Review them against the source before accepting timing."
+    "chapter": "Compare the work.",
+    "start_seconds": 60.273,
+    "end_seconds": 69.32,
+    "voiceover": "Compare jobs by elapsed time and model profile. The CPU and GPU runs shown here use different configurations."
   },
   {
-    "chapter": "See model inputs",
-    "start_seconds": 53,
-    "end_seconds": 59,
-    "capture": "cpu",
-    "marker": "visual-evidence",
-    "voiceover": "Open a visual marker to inspect the evidence behind a proposed description."
+    "chapter": "Different checks. Clear meaning.",
+    "start_seconds": 69.32,
+    "end_seconds": 77.9,
+    "voiceover": "Speech overlap, narration fit, and semantic agreement answer different questions. Unmeasured scores stay unmeasured."
   },
   {
-    "chapter": "Read the response",
-    "start_seconds": 59,
-    "end_seconds": 65,
-    "capture": "cpu",
-    "marker": "model-response",
-    "voiceover": "Review the stored model response, event timing, and the decision to describe or wait."
+    "chapter": "Take the result with you.",
+    "start_seconds": 77.9,
+    "end_seconds": 85.013,
+    "voiceover": "Export editable subtitles and a video with your chosen audio mix. Then listen to the result."
   },
   {
-    "chapter": "Review every cue",
-    "start_seconds": 65,
-    "end_seconds": 71,
-    "capture": "cpu",
-    "marker": "cue-editor",
-    "voiceover": "Review each cue against the visible action. Generated wording still needs human review."
-  },
-  {
-    "chapter": "Inspect the context",
-    "start_seconds": 71,
-    "end_seconds": 77,
-    "capture": "cpu",
-    "marker": "cue-context",
-    "voiceover": "Inspect the context used for cue preparation. Fallback wording stays visible in the record."
-  },
-  {
-    "chapter": "Measure each stage",
-    "start_seconds": 77,
-    "end_seconds": 83,
-    "capture": "cpu",
-    "marker": "stage-timings",
-    "voiceover": "Inspect elapsed time by stage, with the device and saved processing artifacts available."
-  },
-  {
-    "chapter": "Compare jobs",
-    "start_seconds": 83,
-    "end_seconds": 91,
-    "capture": "compare",
-    "marker": "job-comparison",
-    "voiceover": "Compare measured processing time across jobs. These runs use different models and hardware, so they are observational results."
-  },
-  {
-    "chapter": "Keep scores honest",
-    "start_seconds": 91,
-    "end_seconds": 101,
-    "capture": "compare",
-    "marker": "overlap-comparison",
-    "voiceover": "Quality measurements stay separate. Jobs without a reference evaluation are marked not evaluated. A judge score is not percentage accuracy."
-  },
-  {
-    "chapter": "Export the result",
-    "start_seconds": 101,
-    "end_seconds": 107,
-    "capture": "cpu",
-    "marker": "export-mp4",
-    "voiceover": "Export subtitles or an M P four with the selected audio mix and editable subtitle tracks."
+    "chapter": "Hear the difference.",
+    "start_seconds": 85.013,
+    "end_seconds": 89.78,
+    "voiceover": "Here is the same moment, before and after audio description."
   },
   {
     "chapter": "Original soundtrack",
-    "start_seconds": 107,
-    "end_seconds": 114,
-    "capture": null,
-    "marker": null,
+    "start_seconds": 89.78,
+    "end_seconds": 96.38,
     "voiceover": null
   },
   {
     "chapter": "Generated AD mix",
-    "start_seconds": 114,
-    "end_seconds": 121,
-    "capture": null,
-    "marker": null,
+    "start_seconds": 96.38,
+    "end_seconds": 102.98,
     "voiceover": null
   },
   {
-    "chapter": "Inspect. Review. Export.",
-    "start_seconds": 121,
-    "end_seconds": 128,
-    "capture": null,
-    "marker": null,
-    "voiceover": "Run locally, review the evidence, and export an accessible video. Find the walkthrough and measured results in the repository."
+    "chapter": "Inspect. Review. Make it accessible.",
+    "start_seconds": 102.98,
+    "end_seconds": 110.513,
+    "voiceover": "From source video to reviewable narration. Explore the demo, inspect the evidence, and export."
   }
 ]

@@ -36,7 +36,32 @@ try{
   await page.evaluate(()=>{const dot=document.createElement('div');dot.className='demo-pointer';
     document.body.append(dot);document.addEventListener('mousemove',e=>{dot.style.left=e.clientX+'px';dot.style.top=e.clientY+'px'})});
   started=Date.now();
-  if(mode==='compare'){
+  if(mode==='detail'){
+    await click('#example');
+    await page.waitForFunction(()=>document.querySelectorAll('#cue-list button').length===2);
+    await page.locator('#caption-mode').selectOption('ad');
+    await page.evaluate(async()=>{const v=document.querySelector('#video');v.muted=true;v.currentTime=22.8;await v.play()});
+    await page.waitForTimeout(800);await page.evaluate(()=>document.querySelector('#video').pause());
+    await hold('overview',4000);
+    await click('.tick.shot:nth-child(4)');await hold('shots',3500);
+    await click('.tick.scene:nth-child(4)');await hold('scenes',3500);
+    await click('.tick.gap:nth-child(2)');await hold('speech-gaps',3500);
+    let selected;
+    for(const item of await page.locator('.tick.frame.anchor').all()){
+      if(/00:(?:1[6-9]|2[0-4])\./.test(await item.getAttribute('title')||'')){selected=item;break}
+    }
+    if(!selected)throw new Error('Missing accepted egg-cue evidence marker');
+    await selected.scrollIntoViewIfNeeded();await selected.click();
+    await page.evaluate(()=>document.querySelector('#timeline-detail').scrollIntoView({block:'start'}));
+    await hold('model-response',5500);
+    const prompt=page.locator('#timeline-responses details').filter({has:page.locator('summary', {hasText:'VLM prompt'})}).first();
+    await prompt.locator('summary').click();await prompt.scrollIntoViewIfNeeded();await hold('model-prompt',4500);
+    await prompt.locator('summary').click();
+    await page.locator('#cue-list button').nth(1).scrollIntoViewIfNeeded();
+    await page.locator('#cue-list button').nth(1).click();await hold('cue-editor',5000);
+    await page.locator('#cue-input').scrollIntoViewIfNeeded();await hold('cue-context',4500);
+    await page.locator('#export-video').scrollIntoViewIfNeeded();await hold('export',4000);
+  }else if(mode==='compare'){
     await click('#example');
     await page.waitForFunction(()=>document.querySelectorAll('#cue-list button').length>0);
     await page.locator('#refresh-comparison').click();
@@ -120,6 +145,7 @@ try{
   }
   await fs.writeFile(path.join(root,'captures',`${mode}-markers.json`),JSON.stringify({markers,errors,end_seconds:(Date.now()-started)/1000},null,2));
 }finally{
+  if(started)await fs.writeFile(path.join(root,'captures',`${mode}-markers.json`),JSON.stringify({markers,errors,end_seconds:(Date.now()-started)/1000},null,2));
   const video=page.video();await context.close();
   await video.saveAs(path.join(root,'captures',`${mode}-raw.webm`));await browser.close();
 }

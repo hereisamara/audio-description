@@ -2217,6 +2217,44 @@ and dialogue subtitle tracks. No new GPU inference benchmark was run.
 This preparation updates the feature branch only. The user will open the PR
 and decide when to merge it into main.
 
+#### Revised presentation film for the user's YouTube upload
+
+Prepared a new 110.51-second, 1920×1080/30 fps demo in
+`outputs/demo-production/final/AD-Review-Studio-Demo-YouTube-1080p.mp4`.
+It replaces the presentation's system voice with locally generated Kokoro
+v1.0 `af_heart` narration and uses an original 92 BPM instrumental score,
+speech ducking, restrained transition effects, animated typography and
+callouts, reframed UI footage, and a measured-time counter. Fresh UI captures
+show the accepted egg cue's actual evidence, prompt, response, and editor.
+The recorded AD listening example remains the original MMS-TTS output; added
+music is muted for that comparison. No pipeline accuracy or runtime result
+was changed.
+
+The upload copy contains H.264 video and stereo 48 kHz AAC with faststart.
+Full decoding passes without warnings. Measured output loudness is -16.01
+LUFS integrated, -2.49 dBTP. The package also contains SRT/VTT captions, a
+YouTube thumbnail, and suggested title/description/chapters with source and
+voice credits. An archival copy with embedded captions and chapters remains
+under `outputs/demo-production/edit-v2/`. Editing source is
+`scripts/render_studio_film.py` and `scripts/studio_demo_audio.py`; the local
+voice weights and production intermediates remain outside Git.
+
+The user will upload the new MP4 to YouTube and return its URL. The README's
+YouTube thumbnail/link update is pending that URL; no upload, PR creation, or
+merge to main was performed for this revision.
+
+#### Published YouTube showcase
+
+The user supplied `https://youtu.be/hk8OWsknyI0` for the revised film. Its
+public YouTube oEmbed metadata resolves to “AD Review Studio Demo,” by Amara.
+Updated the README and showcase guide with a clickable local thumbnail
+linking to that video. The thumbnail, VTT/SRT, and chapter timestamps now
+match the revised 110.51-second edit. The guide documents Kokoro narration,
+the original score, and the reproducible editing tools. Model inference,
+measured results, and main's four-service implementation are unchanged.
+Publication is on the existing showcase branch; the user retains the PR and
+merge step.
+
 ## Next experiment order
 
 1. Run the updated event-aware pipeline on Lanta and inspect selected evidence,
