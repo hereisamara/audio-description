@@ -1,0 +1,12 @@
+{
+  "title": "Oregon spotted frog · recorded Mac CPU job",
+  "source": "https://commons.wikimedia.org/wiki/File:Up_Close_With_the_Oregon_Spotted_Frog.webm",
+  "credit": "U.S. Fish & Wildlife Service",
+  "license": "U.S. public domain, as listed by Wikimedia Commons",
+  "reference_dialogue_url": "https://commons.wikimedia.org/wiki/TimedText:Up_Close_With_the_Oregon_Spotted_Frog.webm.en.srt",
+  "changes": "Converted to H.264/AAC with the original 1920×1080 resolution and soundtrack.",
+  "benchmark_input_sha256": "9fae844dbc73844505e5f395facc08de42e11785976f518252b0316b79f0693c",
+  "benchmark_resolution": "1920x1080",
+  "packaged_resolution": "1280x720 playback proxy",
+  "note": "Actual model results; packaged MP4s are recompressed playback proxies. Their encode time is excluded from benchmark runtimes."
+}

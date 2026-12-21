@@ -1,0 +1,188 @@
+{
+  "speech": [
+    {
+      "start": 14.65,
+      "end": 18.51
+    },
+    {
+      "start": 35.45,
+      "end": 44.33
+    },
+    {
+      "start": 47.33,
+      "end": 51.75
+    },
+    {
+      "start": 56.55,
+      "end": 71.27
+    },
+    {
+      "start": 73.37,
+      "end": 75.99
+    },
+    {
+      "start": 78.77,
+      "end": 97.85
+    }
+  ],
+  "gaps": [
+    {
+      "start": 0.2,
+      "end": 14.450000000000001,
+      "word_budget": 35
+    },
+    {
+      "start": 18.71,
+      "end": 35.25,
+      "word_budget": 41
+    },
+    {
+      "start": 44.53,
+      "end": 47.129999999999995,
+      "word_budget": 6
+    },
+    {
+      "start": 51.95,
+      "end": 56.349999999999994,
+      "word_budget": 10
+    },
+    {
+      "start": 71.47,
+      "end": 73.17,
+      "word_budget": 4
+    },
+    {
+      "start": 76.19,
+      "end": 78.57,
+      "word_budget": 5
+    },
+    {
+      "start": 98.05,
+      "end": 104.58,
+      "word_budget": 16
+    }
+  ],
+  "gap_audit": [
+    {
+      "start": 0.0,
+      "end": 14.65,
+      "gap_index": 1,
+      "usable_seconds": 14.250000000000002,
+      "minimum_seconds": 1.5,
+      "status": "ad_added",
+      "reason": "cue_placed",
+      "overlaps_dialogue": false,
+      "cue_count": 1
+    },
+    {
+      "start": 18.51,
+      "end": 35.45,
+      "gap_index": 2,
+      "usable_seconds": 16.54,
+      "minimum_seconds": 1.5,
+      "status": "ad_added",
+      "reason": "cue_placed",
+      "overlaps_dialogue": false,
+      "cue_count": 1
+    },
+    {
+      "start": 44.33,
+      "end": 47.33,
+      "gap_index": 3,
+      "usable_seconds": 2.5999999999999943,
+      "minimum_seconds": 1.5,
+      "status": "no_ad",
+      "reason": "no_cue_from_windows",
+      "overlaps_dialogue": false,
+      "cue_count": 0
+    },
+    {
+      "start": 51.75,
+      "end": 56.55,
+      "gap_index": 4,
+      "usable_seconds": 4.3999999999999915,
+      "minimum_seconds": 1.5,
+      "status": "no_ad",
+      "reason": "no_cue_from_windows",
+      "overlaps_dialogue": false,
+      "cue_count": 0
+    },
+    {
+      "start": 71.27,
+      "end": 73.37,
+      "gap_index": 5,
+      "usable_seconds": 1.7000000000000028,
+      "minimum_seconds": 1.5,
+      "status": "no_ad",
+      "reason": "no_cue_from_windows",
+      "overlaps_dialogue": false,
+      "cue_count": 0
+    },
+    {
+      "start": 75.99,
+      "end": 78.77,
+      "gap_index": 6,
+      "usable_seconds": 2.3799999999999955,
+      "minimum_seconds": 1.5,
+      "status": "no_ad",
+      "reason": "no_cue_from_windows",
+      "overlaps_dialogue": false,
+      "cue_count": 0
+    },
+    {
+      "start": 97.85,
+      "end": 104.78,
+      "gap_index": 7,
+      "usable_seconds": 6.530000000000001,
+      "minimum_seconds": 1.5,
+      "status": "no_ad",
+      "reason": "no_cue_from_windows",
+      "overlaps_dialogue": false,
+      "cue_count": 0
+    },
+    {
+      "kind": "scene_fallback",
+      "scene_id": 1,
+      "gap_index": 8,
+      "start": 0.0,
+      "end": 4.237566666666667,
+      "status": "no_ad",
+      "overlaps_dialogue": false,
+      "reason": "no_cue_from_windows",
+      "cue_count": 0
+    },
+    {
+      "kind": "scene_fallback",
+      "scene_id": 3,
+      "gap_index": 9,
+      "start": 6.973633333333334,
+      "end": 14.2142,
+      "status": "no_ad",
+      "overlaps_dialogue": false,
+      "reason": "no_cue_from_windows",
+      "cue_count": 0
+    },
+    {
+      "kind": "scene_fallback",
+      "scene_id": 5,
+      "gap_index": 10,
+      "start": 56.08936666666667,
+      "end": 72.08936666666668,
+      "status": "no_ad",
+      "overlaps_dialogue": false,
+      "reason": "no_cue_from_windows",
+      "cue_count": 0
+    },
+    {
+      "kind": "scene_fallback",
+      "scene_id": 6,
+      "gap_index": 11,
+      "start": 103.67023333333333,
+      "end": 104.78,
+      "status": "no_ad",
+      "overlaps_dialogue": false,
+      "reason": "no_cue_from_windows",
+      "cue_count": 0
+    }
+  ]
+}

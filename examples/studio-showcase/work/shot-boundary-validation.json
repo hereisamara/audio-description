@@ -1,0 +1,260 @@
+{
+  "valid_timeline": true,
+  "warnings": [],
+  "shots": 11,
+  "boundaries": 10,
+  "minimum_shot_duration": 0.3003,
+  "maximum_shot_duration": 41.875167,
+  "evidence": [
+    {
+      "boundary_index": 1,
+      "timestamp": 4.237567,
+      "before": 4.087567,
+      "after": 4.387567,
+      "pixel_difference": 67.1059,
+      "histogram_difference": 0.61786,
+      "evidence_image": "work/shot-boundary-evidence/boundary-001-4.238.jpg"
+    },
+    {
+      "boundary_index": 2,
+      "timestamp": 6.973633,
+      "before": 6.823633,
+      "after": 7.123633,
+      "pixel_difference": 100.7191,
+      "histogram_difference": 0.99912,
+      "evidence_image": "work/shot-boundary-evidence/boundary-002-6.974.jpg"
+    },
+    {
+      "boundary_index": 3,
+      "timestamp": 14.2142,
+      "before": 14.0642,
+      "after": 14.3642,
+      "pixel_difference": 43.8569,
+      "histogram_difference": 0.749685,
+      "evidence_image": "work/shot-boundary-evidence/boundary-003-14.214.jpg"
+    },
+    {
+      "boundary_index": 4,
+      "timestamp": 56.089367,
+      "before": 55.939367,
+      "after": 56.239367,
+      "pixel_difference": 53.8895,
+      "histogram_difference": 0.316196,
+      "evidence_image": "work/shot-boundary-evidence/boundary-004-56.089.jpg"
+    },
+    {
+      "boundary_index": 5,
+      "timestamp": 86.152733,
+      "before": 86.002733,
+      "after": 86.302733,
+      "pixel_difference": 54.1555,
+      "histogram_difference": 0.240394,
+      "evidence_image": "work/shot-boundary-evidence/boundary-005-86.153.jpg"
+    },
+    {
+      "boundary_index": 6,
+      "timestamp": 87.087,
+      "before": 86.937,
+      "after": 87.237,
+      "pixel_difference": 53.7237,
+      "histogram_difference": 0.895168,
+      "evidence_image": "work/shot-boundary-evidence/boundary-006-87.087.jpg"
+    },
+    {
+      "boundary_index": 7,
+      "timestamp": 87.3873,
+      "before": 87.2373,
+      "after": 87.5373,
+      "pixel_difference": 35.1947,
+      "histogram_difference": 0.058857,
+      "evidence_image": "work/shot-boundary-evidence/boundary-007-87.387.jpg"
+    },
+    {
+      "boundary_index": 8,
+      "timestamp": 87.7877,
+      "before": 87.6377,
+      "after": 87.9377,
+      "pixel_difference": 45.5506,
+      "histogram_difference": 0.074386,
+      "evidence_image": "work/shot-boundary-evidence/boundary-008-87.788.jpg"
+    },
+    {
+      "boundary_index": 9,
+      "timestamp": 100.133367,
+      "before": 99.983367,
+      "after": 100.283367,
+      "pixel_difference": 82.5081,
+      "histogram_difference": 0.632999,
+      "evidence_image": "work/shot-boundary-evidence/boundary-009-100.133.jpg"
+    },
+    {
+      "boundary_index": 10,
+      "timestamp": 103.670233,
+      "before": 103.520233,
+      "after": 103.820233,
+      "pixel_difference": 118.2777,
+      "histogram_difference": 0.997383,
+      "evidence_image": "work/shot-boundary-evidence/boundary-010-103.670.jpg"
+    }
+  ],
+  "decoded_boundaries": 10,
+  "evidence_complete": true,
+  "validation_passed": true,
+  "soft_candidates_requiring_review": [
+    {
+      "candidate_index": 1,
+      "timestamp": 3.5035,
+      "frame_difference_score": 16.1965,
+      "evidence_image": "work/shot-boundary-evidence/soft-candidates/candidate-001-3.504.jpg"
+    },
+    {
+      "candidate_index": 2,
+      "timestamp": 37.604233,
+      "frame_difference_score": 16.2311,
+      "evidence_image": "work/shot-boundary-evidence/soft-candidates/candidate-002-37.604.jpg"
+    },
+    {
+      "candidate_index": 3,
+      "timestamp": 52.385667,
+      "frame_difference_score": 12.8132,
+      "evidence_image": "work/shot-boundary-evidence/soft-candidates/candidate-003-52.386.jpg"
+    },
+    {
+      "candidate_index": 4,
+      "timestamp": 56.890167,
+      "frame_difference_score": 15.4385,
+      "evidence_image": "work/shot-boundary-evidence/soft-candidates/candidate-004-56.890.jpg"
+    },
+    {
+      "candidate_index": 5,
+      "timestamp": 57.590867,
+      "frame_difference_score": 22.1433,
+      "evidence_image": "work/shot-boundary-evidence/soft-candidates/candidate-005-57.591.jpg"
+    },
+    {
+      "candidate_index": 6,
+      "timestamp": 79.145733,
+      "frame_difference_score": 14.0025,
+      "evidence_image": "work/shot-boundary-evidence/soft-candidates/candidate-006-79.146.jpg"
+    },
+    {
+      "candidate_index": 7,
+      "timestamp": 81.7817,
+      "frame_difference_score": 14.6774,
+      "evidence_image": "work/shot-boundary-evidence/soft-candidates/candidate-007-81.782.jpg"
+    },
+    {
+      "candidate_index": 8,
+      "timestamp": 83.216467,
+      "frame_difference_score": 16.6777,
+      "evidence_image": "work/shot-boundary-evidence/soft-candidates/candidate-008-83.216.jpg"
+    },
+    {
+      "candidate_index": 9,
+      "timestamp": 83.9839,
+      "frame_difference_score": 16.3702,
+      "evidence_image": "work/shot-boundary-evidence/soft-candidates/candidate-009-83.984.jpg"
+    },
+    {
+      "candidate_index": 10,
+      "timestamp": 84.651233,
+      "frame_difference_score": 23.3262,
+      "evidence_image": "work/shot-boundary-evidence/soft-candidates/candidate-010-84.651.jpg"
+    },
+    {
+      "candidate_index": 11,
+      "timestamp": 85.452033,
+      "frame_difference_score": 25.0126,
+      "evidence_image": "work/shot-boundary-evidence/soft-candidates/candidate-011-85.452.jpg"
+    },
+    {
+      "candidate_index": 12,
+      "timestamp": 88.421667,
+      "frame_difference_score": 14.9672,
+      "evidence_image": "work/shot-boundary-evidence/soft-candidates/candidate-012-88.422.jpg"
+    },
+    {
+      "candidate_index": 13,
+      "timestamp": 89.122367,
+      "frame_difference_score": 19.9266,
+      "evidence_image": "work/shot-boundary-evidence/soft-candidates/candidate-013-89.122.jpg"
+    },
+    {
+      "candidate_index": 14,
+      "timestamp": 89.823067,
+      "frame_difference_score": 13.8616,
+      "evidence_image": "work/shot-boundary-evidence/soft-candidates/candidate-014-89.823.jpg"
+    },
+    {
+      "candidate_index": 15,
+      "timestamp": 90.423667,
+      "frame_difference_score": 26.7757,
+      "evidence_image": "work/shot-boundary-evidence/soft-candidates/candidate-015-90.424.jpg"
+    },
+    {
+      "candidate_index": 16,
+      "timestamp": 91.257833,
+      "frame_difference_score": 17.0192,
+      "evidence_image": "work/shot-boundary-evidence/soft-candidates/candidate-016-91.258.jpg"
+    },
+    {
+      "candidate_index": 17,
+      "timestamp": 95.4954,
+      "frame_difference_score": 16.6137,
+      "evidence_image": "work/shot-boundary-evidence/soft-candidates/candidate-017-95.495.jpg"
+    },
+    {
+      "candidate_index": 18,
+      "timestamp": 96.463033,
+      "frame_difference_score": 12.7253,
+      "evidence_image": "work/shot-boundary-evidence/soft-candidates/candidate-018-96.463.jpg"
+    },
+    {
+      "candidate_index": 19,
+      "timestamp": 97.063633,
+      "frame_difference_score": 18.2865,
+      "evidence_image": "work/shot-boundary-evidence/soft-candidates/candidate-019-97.064.jpg"
+    },
+    {
+      "candidate_index": 20,
+      "timestamp": 97.6976,
+      "frame_difference_score": 17.716,
+      "evidence_image": "work/shot-boundary-evidence/soft-candidates/candidate-020-97.698.jpg"
+    },
+    {
+      "candidate_index": 21,
+      "timestamp": 98.431667,
+      "frame_difference_score": 13.8613,
+      "evidence_image": "work/shot-boundary-evidence/soft-candidates/candidate-021-98.432.jpg"
+    },
+    {
+      "candidate_index": 22,
+      "timestamp": 100.834067,
+      "frame_difference_score": 18.6401,
+      "evidence_image": "work/shot-boundary-evidence/soft-candidates/candidate-022-100.834.jpg"
+    },
+    {
+      "candidate_index": 23,
+      "timestamp": 101.434667,
+      "frame_difference_score": 22.0178,
+      "evidence_image": "work/shot-boundary-evidence/soft-candidates/candidate-023-101.435.jpg"
+    },
+    {
+      "candidate_index": 24,
+      "timestamp": 102.735967,
+      "frame_difference_score": 15.8578,
+      "evidence_image": "work/shot-boundary-evidence/soft-candidates/candidate-024-102.736.jpg"
+    }
+  ],
+  "soft_candidate_count": 24,
+  "near_blank_intervals": [
+    {
+      "start": 0.0,
+      "end": 0.367033
+    },
+    {
+      "start": 103.670233,
+      "end": 104.771333
+    }
+  ]
+}

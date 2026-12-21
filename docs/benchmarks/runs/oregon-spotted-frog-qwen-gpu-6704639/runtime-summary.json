@@ -1,0 +1,1154 @@
+{
+  "started_at": "2026-11-22T16:35:04.371604+00:00",
+  "finished_at": "2026-11-22T16:39:05.810481+00:00",
+  "total_elapsed_seconds": 241.438934,
+  "event_log": "work/runtime-events.jsonl",
+  "hardware": {
+    "platform": "Linux-6.4.0-150700.53.52-default-x86_64-with-glibc2.38",
+    "machine": "x86_64",
+    "processor": "x86_64",
+    "python_version": "3.11.15",
+    "cpu_count_logical": 64,
+    "cuda_visible_devices": "1",
+    "torch_version": "2.5.1",
+    "torch_cuda_build": "12.1",
+    "cuda_available": true,
+    "cuda_device_count": 1,
+    "cuda_devices": [
+      {
+        "index": 0,
+        "name": "NVIDIA A100-SXM4-40GB",
+        "total_memory_mb": 40441.375,
+        "compute_capability": [
+          8,
+          0
+        ]
+      }
+    ]
+  },
+  "totals_by_compute_device": {
+    "cpu": {
+      "stages": 23,
+      "elapsed_seconds": 115.255761,
+      "cpu_seconds": 508.486369
+    },
+    "cuda": {
+      "stages": 6,
+      "elapsed_seconds": 126.034174,
+      "cpu_seconds": 353.838351
+    }
+  },
+  "slowest_stages": [
+    {
+      "index": 19,
+      "stage": "ad_preparation",
+      "status": "completed",
+      "started_offset_seconds": 119.87963,
+      "elapsed_seconds": 58.111989,
+      "cpu_seconds": 196.271208,
+      "average_cpu_cores": 3.3775,
+      "process_peak_rss_mb": 5604.641,
+      "uses_cpu": true,
+      "uses_gpu": false,
+      "compute_device": "cpu",
+      "method": "qwen3_llama_cpp",
+      "reasoning_tokens": 0,
+      "prepared": 3,
+      "fallback": 1,
+      "wait": 4,
+      "contextual_identifications": 1
+    },
+    {
+      "index": 7,
+      "stage": "asr",
+      "status": "completed",
+      "started_offset_seconds": 4.957936,
+      "elapsed_seconds": 55.311055,
+      "cpu_seconds": 111.701815,
+      "average_cpu_cores": 2.0195,
+      "process_peak_rss_mb": 2968.465,
+      "uses_cpu": true,
+      "uses_gpu": true,
+      "requested_method": "transformers",
+      "compute_device": "cuda",
+      "method": "transformers",
+      "model": "models/whisper-small.en-transformers",
+      "skipped": false,
+      "segments": 10,
+      "words": 159,
+      "gpu_name": "NVIDIA A100-SXM4-40GB",
+      "gpu_memory_allocated_start_mb": 0.0,
+      "gpu_memory_reserved_start_mb": 0.0,
+      "gpu_memory_allocated_end_mb": 8.908,
+      "gpu_memory_reserved_end_mb": 2334.0,
+      "gpu_memory_peak_allocated_mb": 2038.152,
+      "gpu_memory_peak_reserved_mb": 2334.0
+    },
+    {
+      "index": 18,
+      "stage": "ad_decisions",
+      "status": "completed",
+      "started_offset_seconds": 86.910653,
+      "elapsed_seconds": 32.967457,
+      "cpu_seconds": 138.431127,
+      "average_cpu_cores": 4.199,
+      "process_peak_rss_mb": 5604.641,
+      "uses_cpu": true,
+      "uses_gpu": true,
+      "method": "qwen25",
+      "compute_device": "cuda",
+      "evidence_max_edge": 640,
+      "evidence_frames_per_window": 3,
+      "ad_plan": "multi",
+      "event_followup_budget": 2,
+      "evidence_sampling": "temporal_windows",
+      "word_budget_stage": "ad_preparation",
+      "processed_gaps": 7,
+      "followup_qwen_attempts": 2,
+      "ad_decisions": 8,
+      "wait_decisions": 0,
+      "qwen_image_grid_thw": [
+        [
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ]
+        ],
+        [
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ]
+        ],
+        [
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ]
+        ],
+        [
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ]
+        ],
+        [
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ]
+        ],
+        [
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ]
+        ],
+        [
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ]
+        ],
+        [
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ]
+        ],
+        [
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ]
+        ],
+        [
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ]
+        ],
+        [
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ]
+        ],
+        [
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ]
+        ],
+        [
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ]
+        ],
+        [
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ]
+        ]
+      ],
+      "qwen_vision_tokens": 8970,
+      "gpu_name": "NVIDIA A100-SXM4-40GB",
+      "gpu_memory_allocated_start_mb": 7212.47998046875,
+      "gpu_memory_reserved_start_mb": 7700.0,
+      "gpu_memory_allocated_end_mb": 7212.48,
+      "gpu_memory_reserved_end_mb": 7916.0,
+      "gpu_memory_peak_allocated_mb": 7397.801,
+      "gpu_memory_peak_reserved_mb": 7916.0
+    },
+    {
+      "index": 22,
+      "stage": "scene_fallback_preparation",
+      "status": "completed",
+      "started_offset_seconds": 207.692856,
+      "elapsed_seconds": 29.135636,
+      "cpu_seconds": 108.657294,
+      "average_cpu_cores": 3.7294,
+      "process_peak_rss_mb": 5604.641,
+      "uses_cpu": true,
+      "uses_gpu": false,
+      "method": "ad_preparation",
+      "compute_device": "cpu"
+    },
+    {
+      "index": 20,
+      "stage": "tts",
+      "status": "completed",
+      "started_offset_seconds": 177.992682,
+      "elapsed_seconds": 17.991325,
+      "cpu_seconds": 40.456625,
+      "average_cpu_cores": 2.2487,
+      "process_peak_rss_mb": 5604.641,
+      "uses_cpu": true,
+      "uses_gpu": true,
+      "requested_method": "transformers",
+      "compute_device": "cuda",
+      "method": "transformers",
+      "generated_cues": 2,
+      "event_aligned_cues": 2,
+      "cue_rewrite_attempts": 1,
+      "cue_rewrite_elapsed_seconds": 10.356841,
+      "gpu_name": "NVIDIA A100-SXM4-40GB",
+      "gpu_memory_allocated_start_mb": 7212.48046875,
+      "gpu_memory_reserved_start_mb": 7916.0,
+      "gpu_memory_allocated_end_mb": 7358.921,
+      "gpu_memory_reserved_end_mb": 7916.0,
+      "gpu_memory_peak_allocated_mb": 7440.145,
+      "gpu_memory_peak_reserved_mb": 7916.0
+    }
+  ],
+  "stages": [
+    {
+      "index": 1,
+      "stage": "media_tools",
+      "status": "completed",
+      "started_offset_seconds": 3.5e-05,
+      "elapsed_seconds": 0.00082,
+      "cpu_seconds": 0.000515,
+      "average_cpu_cores": 0.6286,
+      "process_peak_rss_mb": 73.812,
+      "uses_cpu": true,
+      "uses_gpu": false,
+      "method": "environment_or_path_lookup",
+      "compute_device": "cpu"
+    },
+    {
+      "index": 2,
+      "stage": "media_probe",
+      "status": "completed",
+      "started_offset_seconds": 0.00192,
+      "elapsed_seconds": 2.441614,
+      "cpu_seconds": 0.110364,
+      "average_cpu_cores": 0.0452,
+      "process_peak_rss_mb": 74.312,
+      "uses_cpu": true,
+      "uses_gpu": false,
+      "method": "ffprobe",
+      "compute_device": "cpu",
+      "duration_seconds": 104.78,
+      "width": 1920,
+      "height": 1080,
+      "fps": 29.97003,
+      "has_audio": true
+    },
+    {
+      "index": 3,
+      "stage": "device_selection",
+      "status": "completed",
+      "started_offset_seconds": 2.44416,
+      "elapsed_seconds": 1.96397,
+      "cpu_seconds": 1.735902,
+      "average_cpu_cores": 0.8839,
+      "process_peak_rss_mb": 360.387,
+      "uses_cpu": true,
+      "uses_gpu": false,
+      "method": "cuda_capability_check",
+      "compute_device": "cpu",
+      "requested_device": "cuda",
+      "selected_device": "cuda"
+    },
+    {
+      "index": 4,
+      "stage": "hardware_probe",
+      "status": "completed",
+      "started_offset_seconds": 4.409175,
+      "elapsed_seconds": 0.057953,
+      "cpu_seconds": 0.023154,
+      "average_cpu_cores": 0.3995,
+      "process_peak_rss_mb": 374.43,
+      "uses_cpu": true,
+      "uses_gpu": false,
+      "method": "python_platform_and_torch",
+      "compute_device": "cpu"
+    },
+    {
+      "index": 5,
+      "stage": "audio_extraction",
+      "status": "completed",
+      "started_offset_seconds": 4.468089,
+      "elapsed_seconds": 0.484994,
+      "cpu_seconds": 0.58761,
+      "average_cpu_cores": 1.2116,
+      "process_peak_rss_mb": 374.43,
+      "uses_cpu": true,
+      "uses_gpu": false,
+      "method": "ffmpeg_pcm_s16le_16khz_mono",
+      "compute_device": "cpu"
+    },
+    {
+      "index": 6,
+      "stage": "audio_silence_check",
+      "status": "completed",
+      "started_offset_seconds": 4.954008,
+      "elapsed_seconds": 0.00309,
+      "cpu_seconds": 0.001601,
+      "average_cpu_cores": 0.5183,
+      "process_peak_rss_mb": 377.93,
+      "uses_cpu": true,
+      "uses_gpu": false,
+      "method": "pcm_exact_zero",
+      "compute_device": "cpu",
+      "silent": false
+    },
+    {
+      "index": 7,
+      "stage": "asr",
+      "status": "completed",
+      "started_offset_seconds": 4.957936,
+      "elapsed_seconds": 55.311055,
+      "cpu_seconds": 111.701815,
+      "average_cpu_cores": 2.0195,
+      "process_peak_rss_mb": 2968.465,
+      "uses_cpu": true,
+      "uses_gpu": true,
+      "requested_method": "transformers",
+      "compute_device": "cuda",
+      "method": "transformers",
+      "model": "models/whisper-small.en-transformers",
+      "skipped": false,
+      "segments": 10,
+      "words": 159,
+      "gpu_name": "NVIDIA A100-SXM4-40GB",
+      "gpu_memory_allocated_start_mb": 0.0,
+      "gpu_memory_reserved_start_mb": 0.0,
+      "gpu_memory_allocated_end_mb": 8.908,
+      "gpu_memory_reserved_end_mb": 2334.0,
+      "gpu_memory_peak_allocated_mb": 2038.152,
+      "gpu_memory_peak_reserved_mb": 2334.0
+    },
+    {
+      "index": 8,
+      "stage": "dialogue_timestamp_validation",
+      "status": "completed",
+      "started_offset_seconds": 60.27055,
+      "elapsed_seconds": 0.000202,
+      "cpu_seconds": 0.003223,
+      "average_cpu_cores": 15.9669,
+      "process_peak_rss_mb": 2968.465,
+      "uses_cpu": true,
+      "uses_gpu": false,
+      "method": "whisper_word_duration_validation",
+      "compute_device": "cpu",
+      "minimum_word_duration": 0.03,
+      "maximum_word_duration": 2.5,
+      "raw_words": 159,
+      "validated_words": 154,
+      "rejected_words": 5,
+      "rejected_nonpositive_duration": 0,
+      "rejected_stretched_duration": 5
+    },
+    {
+      "index": 9,
+      "stage": "speech_gap_detection",
+      "status": "completed",
+      "started_offset_seconds": 60.271658,
+      "elapsed_seconds": 0.000203,
+      "cpu_seconds": 0.00325,
+      "average_cpu_cores": 16.0098,
+      "process_peak_rss_mb": 2968.465,
+      "uses_cpu": true,
+      "uses_gpu": false,
+      "method": "validated_word_intervals_padding_merge",
+      "compute_device": "cpu",
+      "speech_intervals": 7,
+      "candidate_gaps": 7
+    },
+    {
+      "index": 10,
+      "stage": "shot_detection",
+      "status": "completed",
+      "started_offset_seconds": 60.272709,
+      "elapsed_seconds": 4.084333,
+      "cpu_seconds": 29.664438,
+      "average_cpu_cores": 7.263,
+      "process_peak_rss_mb": 2968.465,
+      "uses_cpu": true,
+      "uses_gpu": false,
+      "compute_device": "cpu",
+      "fallback_reason": "No module named 'scenedetect'",
+      "method": "opencv_frame_difference",
+      "threshold": 27.0,
+      "shots": 12
+    },
+    {
+      "index": 11,
+      "stage": "shot_boundary_validation",
+      "status": "completed",
+      "started_offset_seconds": 64.358254,
+      "elapsed_seconds": 9.791536,
+      "cpu_seconds": 88.175157,
+      "average_cpu_cores": 9.0052,
+      "process_peak_rss_mb": 2968.465,
+      "uses_cpu": true,
+      "uses_gpu": false,
+      "method": "before_after_evidence",
+      "compute_device": "cpu",
+      "boundaries": 11,
+      "decoded_boundaries": 11,
+      "valid_timeline": true,
+      "evidence_complete": true,
+      "validation_passed": true,
+      "warnings": 0,
+      "soft_candidates": 24,
+      "near_blank_intervals": 2
+    },
+    {
+      "index": 12,
+      "stage": "shot_visual_features",
+      "status": "completed",
+      "started_offset_seconds": 74.150884,
+      "elapsed_seconds": 4.634238,
+      "cpu_seconds": 53.56173,
+      "average_cpu_cores": 11.5578,
+      "process_peak_rss_mb": 2968.465,
+      "uses_cpu": true,
+      "uses_gpu": false,
+      "method": "opencv_hsv_histogram_and_motion",
+      "compute_device": "cpu"
+    },
+    {
+      "index": 13,
+      "stage": "shot_audio_features",
+      "status": "completed",
+      "started_offset_seconds": 78.78631,
+      "elapsed_seconds": 0.049395,
+      "cpu_seconds": 0.729027,
+      "average_cpu_cores": 14.7593,
+      "process_peak_rss_mb": 2968.465,
+      "uses_cpu": true,
+      "uses_gpu": false,
+      "method": "numpy_rms_and_fft_centroid",
+      "compute_device": "cpu"
+    },
+    {
+      "index": 14,
+      "stage": "transcript_shot_alignment",
+      "status": "completed",
+      "started_offset_seconds": 78.83676,
+      "elapsed_seconds": 0.000133,
+      "cpu_seconds": 0.002143,
+      "average_cpu_cores": 16.094,
+      "process_peak_rss_mb": 2968.465,
+      "uses_cpu": true,
+      "uses_gpu": false,
+      "method": "timestamp_overlap",
+      "compute_device": "cpu"
+    },
+    {
+      "index": 15,
+      "stage": "scene_segmentation",
+      "status": "completed",
+      "started_offset_seconds": 78.837706,
+      "elapsed_seconds": 0.000595,
+      "cpu_seconds": 0.009506,
+      "average_cpu_cores": 15.9835,
+      "process_peak_rss_mb": 2968.465,
+      "uses_cpu": true,
+      "uses_gpu": false,
+      "method": "weighted_visual_audio_text_distance",
+      "compute_device": "cpu",
+      "boundary_threshold": 0.52,
+      "scenes": 6
+    },
+    {
+      "index": 16,
+      "stage": "knowledge_index",
+      "status": "completed",
+      "started_offset_seconds": 78.955574,
+      "elapsed_seconds": 0.004712,
+      "cpu_seconds": 0.069806,
+      "average_cpu_cores": 14.8149,
+      "process_peak_rss_mb": 2968.465,
+      "uses_cpu": true,
+      "uses_gpu": false,
+      "method": "sqlite_timestamp_evidence_store",
+      "compute_device": "cpu",
+      "transcript_segments": 10,
+      "shots": 12,
+      "scenes": 6,
+      "confirmed_boundaries": 11,
+      "soft_candidates": 24
+    },
+    {
+      "index": 17,
+      "stage": "visual_backend_initialization",
+      "status": "completed",
+      "started_offset_seconds": 78.961274,
+      "elapsed_seconds": 7.948046,
+      "cpu_seconds": 6.96327,
+      "average_cpu_cores": 0.8761,
+      "process_peak_rss_mb": 5604.641,
+      "uses_cpu": true,
+      "uses_gpu": true,
+      "method": "qwen25",
+      "compute_device": "cuda",
+      "gpu_name": "NVIDIA A100-SXM4-40GB",
+      "gpu_memory_allocated_start_mb": 8.908203125,
+      "gpu_memory_reserved_start_mb": 2334.0,
+      "gpu_memory_allocated_end_mb": 7212.48,
+      "gpu_memory_reserved_end_mb": 7700.0,
+      "gpu_memory_peak_allocated_mb": 7238.449,
+      "gpu_memory_peak_reserved_mb": 7700.0
+    },
+    {
+      "index": 18,
+      "stage": "ad_decisions",
+      "status": "completed",
+      "started_offset_seconds": 86.910653,
+      "elapsed_seconds": 32.967457,
+      "cpu_seconds": 138.431127,
+      "average_cpu_cores": 4.199,
+      "process_peak_rss_mb": 5604.641,
+      "uses_cpu": true,
+      "uses_gpu": true,
+      "method": "qwen25",
+      "compute_device": "cuda",
+      "evidence_max_edge": 640,
+      "evidence_frames_per_window": 3,
+      "ad_plan": "multi",
+      "event_followup_budget": 2,
+      "evidence_sampling": "temporal_windows",
+      "word_budget_stage": "ad_preparation",
+      "processed_gaps": 7,
+      "followup_qwen_attempts": 2,
+      "ad_decisions": 8,
+      "wait_decisions": 0,
+      "qwen_image_grid_thw": [
+        [
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ]
+        ],
+        [
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ]
+        ],
+        [
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ]
+        ],
+        [
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ]
+        ],
+        [
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ]
+        ],
+        [
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ]
+        ],
+        [
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ]
+        ],
+        [
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ]
+        ],
+        [
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ]
+        ],
+        [
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ]
+        ],
+        [
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ]
+        ],
+        [
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ]
+        ],
+        [
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ]
+        ],
+        [
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ],
+          [
+            1,
+            26,
+            46
+          ]
+        ]
+      ],
+      "qwen_vision_tokens": 8970,
+      "gpu_name": "NVIDIA A100-SXM4-40GB",
+      "gpu_memory_allocated_start_mb": 7212.47998046875,
+      "gpu_memory_reserved_start_mb": 7700.0,
+      "gpu_memory_allocated_end_mb": 7212.48,
+      "gpu_memory_reserved_end_mb": 7916.0,
+      "gpu_memory_peak_allocated_mb": 7397.801,
+      "gpu_memory_peak_reserved_mb": 7916.0
+    },
+    {
+      "index": 19,
+      "stage": "ad_preparation",
+      "status": "completed",
+      "started_offset_seconds": 119.87963,
+      "elapsed_seconds": 58.111989,
+      "cpu_seconds": 196.271208,
+      "average_cpu_cores": 3.3775,
+      "process_peak_rss_mb": 5604.641,
+      "uses_cpu": true,
+      "uses_gpu": false,
+      "compute_device": "cpu",
+      "method": "qwen3_llama_cpp",
+      "reasoning_tokens": 0,
+      "prepared": 3,
+      "fallback": 1,
+      "wait": 4,
+      "contextual_identifications": 1
+    },
+    {
+      "index": 20,
+      "stage": "tts",
+      "status": "completed",
+      "started_offset_seconds": 177.992682,
+      "elapsed_seconds": 17.991325,
+      "cpu_seconds": 40.456625,
+      "average_cpu_cores": 2.2487,
+      "process_peak_rss_mb": 5604.641,
+      "uses_cpu": true,
+      "uses_gpu": true,
+      "requested_method": "transformers",
+      "compute_device": "cuda",
+      "method": "transformers",
+      "generated_cues": 2,
+      "event_aligned_cues": 2,
+      "cue_rewrite_attempts": 1,
+      "cue_rewrite_elapsed_seconds": 10.356841,
+      "gpu_name": "NVIDIA A100-SXM4-40GB",
+      "gpu_memory_allocated_start_mb": 7212.48046875,
+      "gpu_memory_reserved_start_mb": 7916.0,
+      "gpu_memory_allocated_end_mb": 7358.921,
+      "gpu_memory_reserved_end_mb": 7916.0,
+      "gpu_memory_peak_allocated_mb": 7440.145,
+      "gpu_memory_peak_reserved_mb": 7916.0
+    },
+    {
+      "index": 21,
+      "stage": "scene_fallback_visual",
+      "status": "completed",
+      "started_offset_seconds": 195.985707,
+      "elapsed_seconds": 11.704797,
+      "cpu_seconds": 56.175939,
+      "average_cpu_cores": 4.7994,
+      "process_peak_rss_mb": 5604.641,
+      "uses_cpu": true,
+      "uses_gpu": true,
+      "method": "qwen25",
+      "compute_device": "cuda",
+      "uncovered_scenes": 4,
+      "gpu_name": "NVIDIA A100-SXM4-40GB",
+      "gpu_memory_allocated_start_mb": 7358.9208984375,
+      "gpu_memory_reserved_start_mb": 7916.0,
+      "gpu_memory_allocated_end_mb": 7358.921,
+      "gpu_memory_reserved_end_mb": 7916.0,
+      "gpu_memory_peak_allocated_mb": 7543.202,
+      "gpu_memory_peak_reserved_mb": 7916.0
+    },
+    {
+      "index": 22,
+      "stage": "scene_fallback_preparation",
+      "status": "completed",
+      "started_offset_seconds": 207.692856,
+      "elapsed_seconds": 29.135636,
+      "cpu_seconds": 108.657294,
+      "average_cpu_cores": 3.7294,
+      "process_peak_rss_mb": 5604.641,
+      "uses_cpu": true,
+      "uses_gpu": false,
+      "method": "ad_preparation",
+      "compute_device": "cpu"
+    },
+    {
+      "index": 23,
+      "stage": "scene_fallback_tts",
+      "status": "completed",
+      "started_offset_seconds": 236.829627,
+      "elapsed_seconds": 0.111494,
+      "cpu_seconds": 0.109575,
+      "average_cpu_cores": 0.9828,
+      "process_peak_rss_mb": 5604.641,
+      "uses_cpu": true,
+      "uses_gpu": true,
+      "method": "transformers",
+      "compute_device": "cuda",
+      "generated_cues": 1,
+      "dialogue_overlap_cues": 1,
+      "gpu_name": "NVIDIA A100-SXM4-40GB",
+      "gpu_memory_allocated_start_mb": 7358.9208984375,
+      "gpu_memory_reserved_start_mb": 7916.0,
+      "gpu_memory_allocated_end_mb": 7358.921,
+      "gpu_memory_reserved_end_mb": 7916.0,
+      "gpu_memory_peak_allocated_mb": 7410.798,
+      "gpu_memory_peak_reserved_mb": 7916.0
+    },
+    {
+      "index": 24,
+      "stage": "visual_proposal_write",
+      "status": "completed",
+      "started_offset_seconds": 236.94276,
+      "elapsed_seconds": 0.002619,
+      "cpu_seconds": 0.001896,
+      "average_cpu_cores": 0.7237,
+      "process_peak_rss_mb": 5604.641,
+      "uses_cpu": true,
+      "uses_gpu": false,
+      "method": "json",
+      "compute_device": "cpu"
+    },
+    {
+      "index": 25,
+      "stage": "knowledge_finalize",
+      "status": "completed",
+      "started_offset_seconds": 236.946185,
+      "elapsed_seconds": 0.051425,
+      "cpu_seconds": 0.004773,
+      "average_cpu_cores": 0.0928,
+      "process_peak_rss_mb": 5604.641,
+      "uses_cpu": true,
+      "uses_gpu": false,
+      "method": "sqlite_decision_upsert",
+      "compute_device": "cpu"
+    },
+    {
+      "index": 26,
+      "stage": "artifact_write",
+      "status": "completed",
+      "started_offset_seconds": 236.998385,
+      "elapsed_seconds": 0.013338,
+      "cpu_seconds": 0.007943,
+      "average_cpu_cores": 0.5955,
+      "process_peak_rss_mb": 5604.641,
+      "uses_cpu": true,
+      "uses_gpu": false,
+      "method": "json_and_webvtt",
+      "compute_device": "cpu"
+    },
+    {
+      "index": 27,
+      "stage": "video_mix",
+      "status": "completed",
+      "started_offset_seconds": 237.012493,
+      "elapsed_seconds": 2.360148,
+      "cpu_seconds": 4.429731,
+      "average_cpu_cores": 1.8769,
+      "process_peak_rss_mb": 5604.641,
+      "uses_cpu": true,
+      "uses_gpu": false,
+      "compute_device": "cpu",
+      "method": "ffmpeg_filter_complex_audio_mix"
+    },
+    {
+      "index": 28,
+      "stage": "output_validation",
+      "status": "completed",
+      "started_offset_seconds": 239.373943,
+      "elapsed_seconds": 2.061356,
+      "cpu_seconds": 24.435495,
+      "average_cpu_cores": 11.8541,
+      "process_peak_rss_mb": 5604.641,
+      "uses_cpu": true,
+      "uses_gpu": false,
+      "method": "ffmpeg_full_decode",
+      "compute_device": "cpu"
+    },
+    {
+      "index": 29,
+      "stage": "evaluation",
+      "status": "completed",
+      "started_offset_seconds": 241.436603,
+      "elapsed_seconds": 0.001462,
+      "cpu_seconds": 0.000603,
+      "average_cpu_cores": 0.4124,
+      "process_peak_rss_mb": 5604.641,
+      "uses_cpu": true,
+      "uses_gpu": false,
+      "method": "internal_metrics",
+      "compute_device": "cpu"
+    }
+  ]
+}

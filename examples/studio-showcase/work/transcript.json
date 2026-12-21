@@ -1,0 +1,1519 @@
+{
+  "report": {
+    "backend": "transformers",
+    "model": "models/whisper-tiny.en",
+    "device": "cpu",
+    "compute_type": "float32",
+    "language": "en",
+    "is_multilingual": false,
+    "segments": 8,
+    "words": 147,
+    "raw_segments": 8,
+    "raw_words": 147,
+    "validated_segments": 8,
+    "validated_words": 136
+  },
+  "segments": [
+    {
+      "start": 14.9,
+      "end": 18.26,
+      "text": "an example of an egg mass that was more recently laid, probably within the"
+    },
+    {
+      "start": 35.7,
+      "end": 44.08,
+      "text": "over here. Mass is a big one. That was laid by a big female, maybe a couple of egg masses in there,"
+    },
+    {
+      "start": 47.58,
+      "end": 51.5,
+      "text": "They don't move a whole lot when they're still in the gelatinous"
+    },
+    {
+      "start": 56.8,
+      "end": 68.76,
+      "text": "Okay, so here's a little juvenile spotted frog, looks like he's about a year old, and this is a location where whole bunch of egg masses were laid last year, so he's"
+    },
+    {
+      "start": 68.78,
+      "end": 71.02,
+      "text": "probably enjoying the oxbow here"
+    },
+    {
+      "start": 73.62,
+      "end": 75.74,
+      "text": "living a good life here on Crescent"
+    },
+    {
+      "start": 79.02,
+      "end": 91.02,
+      "text": "When they're young, they're pretty dark. can't see the ragged spots on their back, but as they get older, legs become more orange. See,"
+    },
+    {
+      "start": 91.02,
+      "end": 97.6,
+      "text": "they've got a little said he's got orange legs there but as he gets older they're gonna get more orange"
+    }
+  ],
+  "words": [
+    {
+      "start": 14.9,
+      "end": 15.08,
+      "text": "an"
+    },
+    {
+      "start": 15.08,
+      "end": 15.34,
+      "text": "example"
+    },
+    {
+      "start": 15.34,
+      "end": 15.5,
+      "text": "of"
+    },
+    {
+      "start": 15.5,
+      "end": 15.58,
+      "text": "an"
+    },
+    {
+      "start": 15.58,
+      "end": 15.74,
+      "text": "egg"
+    },
+    {
+      "start": 15.74,
+      "end": 16.02,
+      "text": "mass"
+    },
+    {
+      "start": 16.02,
+      "end": 16.2,
+      "text": "that"
+    },
+    {
+      "start": 16.2,
+      "end": 16.46,
+      "text": "was"
+    },
+    {
+      "start": 16.46,
+      "end": 16.68,
+      "text": "more"
+    },
+    {
+      "start": 16.68,
+      "end": 17.0,
+      "text": "recently"
+    },
+    {
+      "start": 17.0,
+      "end": 17.52,
+      "text": "laid,"
+    },
+    {
+      "start": 17.52,
+      "end": 17.8,
+      "text": "probably"
+    },
+    {
+      "start": 17.8,
+      "end": 18.08,
+      "text": "within"
+    },
+    {
+      "start": 18.08,
+      "end": 18.26,
+      "text": "the"
+    },
+    {
+      "start": 35.7,
+      "end": 35.78,
+      "text": "over"
+    },
+    {
+      "start": 35.78,
+      "end": 37.66,
+      "text": "here."
+    },
+    {
+      "start": 37.66,
+      "end": 37.94,
+      "text": "Mass"
+    },
+    {
+      "start": 37.94,
+      "end": 38.16,
+      "text": "is"
+    },
+    {
+      "start": 38.16,
+      "end": 38.22,
+      "text": "a"
+    },
+    {
+      "start": 38.22,
+      "end": 38.44,
+      "text": "big"
+    },
+    {
+      "start": 38.44,
+      "end": 39.62,
+      "text": "one."
+    },
+    {
+      "start": 39.62,
+      "end": 39.76,
+      "text": "That"
+    },
+    {
+      "start": 39.76,
+      "end": 39.92,
+      "text": "was"
+    },
+    {
+      "start": 39.92,
+      "end": 40.12,
+      "text": "laid"
+    },
+    {
+      "start": 40.12,
+      "end": 40.46,
+      "text": "by"
+    },
+    {
+      "start": 40.46,
+      "end": 40.54,
+      "text": "a"
+    },
+    {
+      "start": 40.54,
+      "end": 40.82,
+      "text": "big"
+    },
+    {
+      "start": 40.82,
+      "end": 41.42,
+      "text": "female,"
+    },
+    {
+      "start": 41.42,
+      "end": 41.9,
+      "text": "maybe"
+    },
+    {
+      "start": 41.9,
+      "end": 42.3,
+      "text": "a"
+    },
+    {
+      "start": 42.3,
+      "end": 42.52,
+      "text": "couple"
+    },
+    {
+      "start": 42.52,
+      "end": 42.68,
+      "text": "of"
+    },
+    {
+      "start": 42.84,
+      "end": 42.88,
+      "text": "egg"
+    },
+    {
+      "start": 42.88,
+      "end": 43.2,
+      "text": "masses"
+    },
+    {
+      "start": 43.2,
+      "end": 43.48,
+      "text": "in"
+    },
+    {
+      "start": 43.48,
+      "end": 44.08,
+      "text": "there,"
+    },
+    {
+      "start": 47.58,
+      "end": 47.92,
+      "text": "They"
+    },
+    {
+      "start": 47.92,
+      "end": 48.12,
+      "text": "don't"
+    },
+    {
+      "start": 48.12,
+      "end": 48.32,
+      "text": "move"
+    },
+    {
+      "start": 48.32,
+      "end": 48.48,
+      "text": "a"
+    },
+    {
+      "start": 48.48,
+      "end": 48.66,
+      "text": "whole"
+    },
+    {
+      "start": 48.66,
+      "end": 48.88,
+      "text": "lot"
+    },
+    {
+      "start": 48.88,
+      "end": 49.0,
+      "text": "when"
+    },
+    {
+      "start": 49.0,
+      "end": 49.22,
+      "text": "they're"
+    },
+    {
+      "start": 49.22,
+      "end": 49.42,
+      "text": "still"
+    },
+    {
+      "start": 49.42,
+      "end": 49.88,
+      "text": "in"
+    },
+    {
+      "start": 49.88,
+      "end": 50.9,
+      "text": "the"
+    },
+    {
+      "start": 50.9,
+      "end": 51.5,
+      "text": "gelatinous"
+    },
+    {
+      "start": 56.8,
+      "end": 57.36,
+      "text": "Okay,"
+    },
+    {
+      "start": 57.36,
+      "end": 57.42,
+      "text": "so"
+    },
+    {
+      "start": 57.42,
+      "end": 57.64,
+      "text": "here's"
+    },
+    {
+      "start": 57.64,
+      "end": 57.8,
+      "text": "a"
+    },
+    {
+      "start": 57.8,
+      "end": 58.04,
+      "text": "little"
+    },
+    {
+      "start": 58.04,
+      "end": 58.6,
+      "text": "juvenile"
+    },
+    {
+      "start": 58.6,
+      "end": 59.2,
+      "text": "spotted"
+    },
+    {
+      "start": 59.2,
+      "end": 60.96,
+      "text": "frog,"
+    },
+    {
+      "start": 60.96,
+      "end": 61.14,
+      "text": "looks"
+    },
+    {
+      "start": 61.14,
+      "end": 61.32,
+      "text": "like"
+    },
+    {
+      "start": 61.32,
+      "end": 61.46,
+      "text": "he's"
+    },
+    {
+      "start": 61.46,
+      "end": 61.66,
+      "text": "about"
+    },
+    {
+      "start": 61.66,
+      "end": 61.82,
+      "text": "a"
+    },
+    {
+      "start": 61.82,
+      "end": 62.14,
+      "text": "year"
+    },
+    {
+      "start": 62.14,
+      "end": 62.88,
+      "text": "old,"
+    },
+    {
+      "start": 62.88,
+      "end": 63.52,
+      "text": "and"
+    },
+    {
+      "start": 63.52,
+      "end": 63.78,
+      "text": "this"
+    },
+    {
+      "start": 63.78,
+      "end": 64.58,
+      "text": "is"
+    },
+    {
+      "start": 64.58,
+      "end": 64.9,
+      "text": "a"
+    },
+    {
+      "start": 64.9,
+      "end": 65.36,
+      "text": "location"
+    },
+    {
+      "start": 65.36,
+      "end": 65.68,
+      "text": "where"
+    },
+    {
+      "start": 65.7,
+      "end": 65.8,
+      "text": "whole"
+    },
+    {
+      "start": 65.8,
+      "end": 66.0,
+      "text": "bunch"
+    },
+    {
+      "start": 66.0,
+      "end": 66.04,
+      "text": "of"
+    },
+    {
+      "start": 66.04,
+      "end": 66.2,
+      "text": "egg"
+    },
+    {
+      "start": 66.2,
+      "end": 66.42,
+      "text": "masses"
+    },
+    {
+      "start": 66.42,
+      "end": 66.66,
+      "text": "were"
+    },
+    {
+      "start": 66.66,
+      "end": 66.86,
+      "text": "laid"
+    },
+    {
+      "start": 66.86,
+      "end": 67.14,
+      "text": "last"
+    },
+    {
+      "start": 67.14,
+      "end": 67.5,
+      "text": "year,"
+    },
+    {
+      "start": 67.5,
+      "end": 68.04,
+      "text": "so"
+    },
+    {
+      "start": 68.04,
+      "end": 68.76,
+      "text": "he's"
+    },
+    {
+      "start": 68.78,
+      "end": 69.06,
+      "text": "probably"
+    },
+    {
+      "start": 69.06,
+      "end": 69.6,
+      "text": "enjoying"
+    },
+    {
+      "start": 69.6,
+      "end": 69.86,
+      "text": "the"
+    },
+    {
+      "start": 69.86,
+      "end": 70.32,
+      "text": "oxbow"
+    },
+    {
+      "start": 70.32,
+      "end": 71.02,
+      "text": "here"
+    },
+    {
+      "start": 73.62,
+      "end": 74.2,
+      "text": "living"
+    },
+    {
+      "start": 74.2,
+      "end": 74.36,
+      "text": "a"
+    },
+    {
+      "start": 74.36,
+      "end": 74.6,
+      "text": "good"
+    },
+    {
+      "start": 74.76,
+      "end": 74.98,
+      "text": "life"
+    },
+    {
+      "start": 74.98,
+      "end": 75.2,
+      "text": "here"
+    },
+    {
+      "start": 75.2,
+      "end": 75.44,
+      "text": "on"
+    },
+    {
+      "start": 75.44,
+      "end": 75.74,
+      "text": "Crescent"
+    },
+    {
+      "start": 79.02,
+      "end": 81.38,
+      "text": "When"
+    },
+    {
+      "start": 81.38,
+      "end": 81.56,
+      "text": "they're"
+    },
+    {
+      "start": 81.56,
+      "end": 82.06,
+      "text": "young,"
+    },
+    {
+      "start": 82.06,
+      "end": 82.1,
+      "text": "they're"
+    },
+    {
+      "start": 82.1,
+      "end": 82.44,
+      "text": "pretty"
+    },
+    {
+      "start": 82.44,
+      "end": 82.9,
+      "text": "dark."
+    },
+    {
+      "start": 82.9,
+      "end": 83.2,
+      "text": "can't"
+    },
+    {
+      "start": 83.2,
+      "end": 83.54,
+      "text": "see"
+    },
+    {
+      "start": 83.54,
+      "end": 83.86,
+      "text": "the"
+    },
+    {
+      "start": 83.86,
+      "end": 84.12,
+      "text": "ragged"
+    },
+    {
+      "start": 84.12,
+      "end": 84.52,
+      "text": "spots"
+    },
+    {
+      "start": 84.52,
+      "end": 84.68,
+      "text": "on"
+    },
+    {
+      "start": 84.68,
+      "end": 84.84,
+      "text": "their"
+    },
+    {
+      "start": 84.84,
+      "end": 85.66,
+      "text": "back,"
+    },
+    {
+      "start": 85.66,
+      "end": 85.96,
+      "text": "but"
+    },
+    {
+      "start": 85.96,
+      "end": 86.08,
+      "text": "as"
+    },
+    {
+      "start": 86.08,
+      "end": 86.22,
+      "text": "they"
+    },
+    {
+      "start": 86.22,
+      "end": 86.4,
+      "text": "get"
+    },
+    {
+      "start": 86.4,
+      "end": 86.86,
+      "text": "older,"
+    },
+    {
+      "start": 86.86,
+      "end": 87.2,
+      "text": "legs"
+    },
+    {
+      "start": 87.2,
+      "end": 87.7,
+      "text": "become"
+    },
+    {
+      "start": 87.94,
+      "end": 88.06,
+      "text": "more"
+    },
+    {
+      "start": 88.06,
+      "end": 90.1,
+      "text": "orange."
+    },
+    {
+      "start": 90.12,
+      "end": 91.02,
+      "text": "See,"
+    },
+    {
+      "start": 91.02,
+      "end": 91.36,
+      "text": "they've"
+    },
+    {
+      "start": 91.36,
+      "end": 91.48,
+      "text": "got"
+    },
+    {
+      "start": 91.48,
+      "end": 91.54,
+      "text": "a"
+    },
+    {
+      "start": 91.54,
+      "end": 91.72,
+      "text": "little"
+    },
+    {
+      "start": 91.88,
+      "end": 91.98,
+      "text": "said"
+    },
+    {
+      "start": 91.98,
+      "end": 92.18,
+      "text": "he's"
+    },
+    {
+      "start": 92.18,
+      "end": 92.4,
+      "text": "got"
+    },
+    {
+      "start": 92.4,
+      "end": 92.7,
+      "text": "orange"
+    },
+    {
+      "start": 92.7,
+      "end": 93.3,
+      "text": "legs"
+    },
+    {
+      "start": 93.3,
+      "end": 94.88,
+      "text": "there"
+    },
+    {
+      "start": 94.88,
+      "end": 95.24,
+      "text": "but"
+    },
+    {
+      "start": 95.24,
+      "end": 95.36,
+      "text": "as"
+    },
+    {
+      "start": 95.36,
+      "end": 95.42,
+      "text": "he"
+    },
+    {
+      "start": 95.48,
+      "end": 95.66,
+      "text": "gets"
+    },
+    {
+      "start": 95.66,
+      "end": 95.88,
+      "text": "older"
+    },
+    {
+      "start": 95.88,
+      "end": 96.04,
+      "text": "they're"
+    },
+    {
+      "start": 96.04,
+      "end": 96.16,
+      "text": "gonna"
+    },
+    {
+      "start": 96.16,
+      "end": 96.38,
+      "text": "get"
+    },
+    {
+      "start": 96.38,
+      "end": 96.64,
+      "text": "more"
+    },
+    {
+      "start": 96.64,
+      "end": 97.6,
+      "text": "orange"
+    }
+  ],
+  "raw_segments": [
+    {
+      "start": 0.0,
+      "end": 11.14,
+      "text": "So"
+    },
+    {
+      "start": 11.14,
+      "end": 18.26,
+      "text": "here's an example of an egg mass that was more recently laid, probably within the"
+    },
+    {
+      "start": 35.7,
+      "end": 47.58,
+      "text": "over here. Mass is a big one. That was laid by a big female, maybe a couple of egg masses in there, really free."
+    },
+    {
+      "start": 47.58,
+      "end": 59.2,
+      "text": "They don't move a whole lot when they're still in the gelatinous mass. Okay, so here's a little juvenile spotted"
+    },
+    {
+      "start": 59.2,
+      "end": 71.02,
+      "text": "frog, looks like he's about a year old, and this is a location where a whole bunch of egg masses were laid last year, so he's probably enjoying the oxbow here"
+    },
+    {
+      "start": 71.02,
+      "end": 82.9,
+      "text": "and living a good life here on Crescent Creek. When they're young, they're pretty dark. You"
+    },
+    {
+      "start": 82.9,
+      "end": 94.88,
+      "text": "can't see the ragged spots on their back, but as they get older, their legs become more orange. See, they've got a little said he's got orange legs there"
+    },
+    {
+      "start": 94.88,
+      "end": 103.0,
+      "text": "but as he gets older they're gonna get more orange okay"
+    }
+  ],
+  "raw_words": [
+    {
+      "start": 0.0,
+      "end": 11.14,
+      "text": "So"
+    },
+    {
+      "start": 11.14,
+      "end": 14.9,
+      "text": "here's"
+    },
+    {
+      "start": 14.9,
+      "end": 15.08,
+      "text": "an"
+    },
+    {
+      "start": 15.08,
+      "end": 15.34,
+      "text": "example"
+    },
+    {
+      "start": 15.34,
+      "end": 15.5,
+      "text": "of"
+    },
+    {
+      "start": 15.5,
+      "end": 15.58,
+      "text": "an"
+    },
+    {
+      "start": 15.58,
+      "end": 15.74,
+      "text": "egg"
+    },
+    {
+      "start": 15.74,
+      "end": 16.02,
+      "text": "mass"
+    },
+    {
+      "start": 16.02,
+      "end": 16.2,
+      "text": "that"
+    },
+    {
+      "start": 16.2,
+      "end": 16.46,
+      "text": "was"
+    },
+    {
+      "start": 16.46,
+      "end": 16.68,
+      "text": "more"
+    },
+    {
+      "start": 16.68,
+      "end": 17.0,
+      "text": "recently"
+    },
+    {
+      "start": 17.0,
+      "end": 17.52,
+      "text": "laid,"
+    },
+    {
+      "start": 17.52,
+      "end": 17.8,
+      "text": "probably"
+    },
+    {
+      "start": 17.8,
+      "end": 18.08,
+      "text": "within"
+    },
+    {
+      "start": 18.08,
+      "end": 18.26,
+      "text": "the"
+    },
+    {
+      "start": 35.7,
+      "end": 35.78,
+      "text": "over"
+    },
+    {
+      "start": 35.78,
+      "end": 37.66,
+      "text": "here."
+    },
+    {
+      "start": 37.66,
+      "end": 37.94,
+      "text": "Mass"
+    },
+    {
+      "start": 37.94,
+      "end": 38.16,
+      "text": "is"
+    },
+    {
+      "start": 38.16,
+      "end": 38.22,
+      "text": "a"
+    },
+    {
+      "start": 38.22,
+      "end": 38.44,
+      "text": "big"
+    },
+    {
+      "start": 38.44,
+      "end": 39.62,
+      "text": "one."
+    },
+    {
+      "start": 39.62,
+      "end": 39.76,
+      "text": "That"
+    },
+    {
+      "start": 39.76,
+      "end": 39.92,
+      "text": "was"
+    },
+    {
+      "start": 39.92,
+      "end": 40.12,
+      "text": "laid"
+    },
+    {
+      "start": 40.12,
+      "end": 40.46,
+      "text": "by"
+    },
+    {
+      "start": 40.46,
+      "end": 40.54,
+      "text": "a"
+    },
+    {
+      "start": 40.54,
+      "end": 40.82,
+      "text": "big"
+    },
+    {
+      "start": 40.82,
+      "end": 41.42,
+      "text": "female,"
+    },
+    {
+      "start": 41.42,
+      "end": 41.9,
+      "text": "maybe"
+    },
+    {
+      "start": 41.9,
+      "end": 42.3,
+      "text": "a"
+    },
+    {
+      "start": 42.3,
+      "end": 42.52,
+      "text": "couple"
+    },
+    {
+      "start": 42.52,
+      "end": 42.68,
+      "text": "of"
+    },
+    {
+      "start": 42.84,
+      "end": 42.88,
+      "text": "egg"
+    },
+    {
+      "start": 42.88,
+      "end": 43.2,
+      "text": "masses"
+    },
+    {
+      "start": 43.2,
+      "end": 43.48,
+      "text": "in"
+    },
+    {
+      "start": 43.48,
+      "end": 44.08,
+      "text": "there,"
+    },
+    {
+      "start": 44.08,
+      "end": 44.08,
+      "text": "really"
+    },
+    {
+      "start": 44.08,
+      "end": 47.58,
+      "text": "free."
+    },
+    {
+      "start": 47.58,
+      "end": 47.92,
+      "text": "They"
+    },
+    {
+      "start": 47.92,
+      "end": 48.12,
+      "text": "don't"
+    },
+    {
+      "start": 48.12,
+      "end": 48.32,
+      "text": "move"
+    },
+    {
+      "start": 48.32,
+      "end": 48.48,
+      "text": "a"
+    },
+    {
+      "start": 48.48,
+      "end": 48.66,
+      "text": "whole"
+    },
+    {
+      "start": 48.66,
+      "end": 48.88,
+      "text": "lot"
+    },
+    {
+      "start": 48.88,
+      "end": 49.0,
+      "text": "when"
+    },
+    {
+      "start": 49.0,
+      "end": 49.22,
+      "text": "they're"
+    },
+    {
+      "start": 49.22,
+      "end": 49.42,
+      "text": "still"
+    },
+    {
+      "start": 49.42,
+      "end": 49.88,
+      "text": "in"
+    },
+    {
+      "start": 49.88,
+      "end": 50.9,
+      "text": "the"
+    },
+    {
+      "start": 50.9,
+      "end": 51.5,
+      "text": "gelatinous"
+    },
+    {
+      "start": 51.5,
+      "end": 56.58,
+      "text": "mass."
+    },
+    {
+      "start": 56.8,
+      "end": 57.36,
+      "text": "Okay,"
+    },
+    {
+      "start": 57.36,
+      "end": 57.42,
+      "text": "so"
+    },
+    {
+      "start": 57.42,
+      "end": 57.64,
+      "text": "here's"
+    },
+    {
+      "start": 57.64,
+      "end": 57.8,
+      "text": "a"
+    },
+    {
+      "start": 57.8,
+      "end": 58.04,
+      "text": "little"
+    },
+    {
+      "start": 58.04,
+      "end": 58.6,
+      "text": "juvenile"
+    },
+    {
+      "start": 58.6,
+      "end": 59.2,
+      "text": "spotted"
+    },
+    {
+      "start": 59.2,
+      "end": 60.96,
+      "text": "frog,"
+    },
+    {
+      "start": 60.96,
+      "end": 61.14,
+      "text": "looks"
+    },
+    {
+      "start": 61.14,
+      "end": 61.32,
+      "text": "like"
+    },
+    {
+      "start": 61.32,
+      "end": 61.46,
+      "text": "he's"
+    },
+    {
+      "start": 61.46,
+      "end": 61.66,
+      "text": "about"
+    },
+    {
+      "start": 61.66,
+      "end": 61.82,
+      "text": "a"
+    },
+    {
+      "start": 61.82,
+      "end": 62.14,
+      "text": "year"
+    },
+    {
+      "start": 62.14,
+      "end": 62.88,
+      "text": "old,"
+    },
+    {
+      "start": 62.88,
+      "end": 63.52,
+      "text": "and"
+    },
+    {
+      "start": 63.52,
+      "end": 63.78,
+      "text": "this"
+    },
+    {
+      "start": 63.78,
+      "end": 64.58,
+      "text": "is"
+    },
+    {
+      "start": 64.58,
+      "end": 64.9,
+      "text": "a"
+    },
+    {
+      "start": 64.9,
+      "end": 65.36,
+      "text": "location"
+    },
+    {
+      "start": 65.36,
+      "end": 65.68,
+      "text": "where"
+    },
+    {
+      "start": 65.68,
+      "end": 65.7,
+      "text": "a"
+    },
+    {
+      "start": 65.7,
+      "end": 65.8,
+      "text": "whole"
+    },
+    {
+      "start": 65.8,
+      "end": 66.0,
+      "text": "bunch"
+    },
+    {
+      "start": 66.0,
+      "end": 66.04,
+      "text": "of"
+    },
+    {
+      "start": 66.04,
+      "end": 66.2,
+      "text": "egg"
+    },
+    {
+      "start": 66.2,
+      "end": 66.42,
+      "text": "masses"
+    },
+    {
+      "start": 66.42,
+      "end": 66.66,
+      "text": "were"
+    },
+    {
+      "start": 66.66,
+      "end": 66.86,
+      "text": "laid"
+    },
+    {
+      "start": 66.86,
+      "end": 67.14,
+      "text": "last"
+    },
+    {
+      "start": 67.14,
+      "end": 67.5,
+      "text": "year,"
+    },
+    {
+      "start": 67.5,
+      "end": 68.04,
+      "text": "so"
+    },
+    {
+      "start": 68.04,
+      "end": 68.76,
+      "text": "he's"
+    },
+    {
+      "start": 68.78,
+      "end": 69.06,
+      "text": "probably"
+    },
+    {
+      "start": 69.06,
+      "end": 69.6,
+      "text": "enjoying"
+    },
+    {
+      "start": 69.6,
+      "end": 69.86,
+      "text": "the"
+    },
+    {
+      "start": 69.86,
+      "end": 70.32,
+      "text": "oxbow"
+    },
+    {
+      "start": 70.32,
+      "end": 71.02,
+      "text": "here"
+    },
+    {
+      "start": 71.02,
+      "end": 73.62,
+      "text": "and"
+    },
+    {
+      "start": 73.62,
+      "end": 74.2,
+      "text": "living"
+    },
+    {
+      "start": 74.2,
+      "end": 74.36,
+      "text": "a"
+    },
+    {
+      "start": 74.36,
+      "end": 74.6,
+      "text": "good"
+    },
+    {
+      "start": 74.76,
+      "end": 74.98,
+      "text": "life"
+    },
+    {
+      "start": 74.98,
+      "end": 75.2,
+      "text": "here"
+    },
+    {
+      "start": 75.2,
+      "end": 75.44,
+      "text": "on"
+    },
+    {
+      "start": 75.44,
+      "end": 75.74,
+      "text": "Crescent"
+    },
+    {
+      "start": 75.74,
+      "end": 79.0,
+      "text": "Creek."
+    },
+    {
+      "start": 79.02,
+      "end": 81.38,
+      "text": "When"
+    },
+    {
+      "start": 81.38,
+      "end": 81.56,
+      "text": "they're"
+    },
+    {
+      "start": 81.56,
+      "end": 82.06,
+      "text": "young,"
+    },
+    {
+      "start": 82.06,
+      "end": 82.1,
+      "text": "they're"
+    },
+    {
+      "start": 82.1,
+      "end": 82.44,
+      "text": "pretty"
+    },
+    {
+      "start": 82.44,
+      "end": 82.9,
+      "text": "dark."
+    },
+    {
+      "start": 82.9,
+      "end": 82.9,
+      "text": "You"
+    },
+    {
+      "start": 82.9,
+      "end": 83.2,
+      "text": "can't"
+    },
+    {
+      "start": 83.2,
+      "end": 83.54,
+      "text": "see"
+    },
+    {
+      "start": 83.54,
+      "end": 83.86,
+      "text": "the"
+    },
+    {
+      "start": 83.86,
+      "end": 84.12,
+      "text": "ragged"
+    },
+    {
+      "start": 84.12,
+      "end": 84.52,
+      "text": "spots"
+    },
+    {
+      "start": 84.52,
+      "end": 84.68,
+      "text": "on"
+    },
+    {
+      "start": 84.68,
+      "end": 84.84,
+      "text": "their"
+    },
+    {
+      "start": 84.84,
+      "end": 85.66,
+      "text": "back,"
+    },
+    {
+      "start": 85.66,
+      "end": 85.96,
+      "text": "but"
+    },
+    {
+      "start": 85.96,
+      "end": 86.08,
+      "text": "as"
+    },
+    {
+      "start": 86.08,
+      "end": 86.22,
+      "text": "they"
+    },
+    {
+      "start": 86.22,
+      "end": 86.4,
+      "text": "get"
+    },
+    {
+      "start": 86.4,
+      "end": 86.86,
+      "text": "older,"
+    },
+    {
+      "start": 86.86,
+      "end": 86.86,
+      "text": "their"
+    },
+    {
+      "start": 86.86,
+      "end": 87.2,
+      "text": "legs"
+    },
+    {
+      "start": 87.2,
+      "end": 87.7,
+      "text": "become"
+    },
+    {
+      "start": 87.94,
+      "end": 88.06,
+      "text": "more"
+    },
+    {
+      "start": 88.06,
+      "end": 90.1,
+      "text": "orange."
+    },
+    {
+      "start": 90.12,
+      "end": 91.02,
+      "text": "See,"
+    },
+    {
+      "start": 91.02,
+      "end": 91.36,
+      "text": "they've"
+    },
+    {
+      "start": 91.36,
+      "end": 91.48,
+      "text": "got"
+    },
+    {
+      "start": 91.48,
+      "end": 91.54,
+      "text": "a"
+    },
+    {
+      "start": 91.54,
+      "end": 91.72,
+      "text": "little"
+    },
+    {
+      "start": 91.88,
+      "end": 91.98,
+      "text": "said"
+    },
+    {
+      "start": 91.98,
+      "end": 92.18,
+      "text": "he's"
+    },
+    {
+      "start": 92.18,
+      "end": 92.4,
+      "text": "got"
+    },
+    {
+      "start": 92.4,
+      "end": 92.7,
+      "text": "orange"
+    },
+    {
+      "start": 92.7,
+      "end": 93.3,
+      "text": "legs"
+    },
+    {
+      "start": 93.3,
+      "end": 94.88,
+      "text": "there"
+    },
+    {
+      "start": 94.88,
+      "end": 95.24,
+      "text": "but"
+    },
+    {
+      "start": 95.24,
+      "end": 95.36,
+      "text": "as"
+    },
+    {
+      "start": 95.36,
+      "end": 95.42,
+      "text": "he"
+    },
+    {
+      "start": 95.48,
+      "end": 95.66,
+      "text": "gets"
+    },
+    {
+      "start": 95.66,
+      "end": 95.88,
+      "text": "older"
+    },
+    {
+      "start": 95.88,
+      "end": 96.04,
+      "text": "they're"
+    },
+    {
+      "start": 96.04,
+      "end": 96.16,
+      "text": "gonna"
+    },
+    {
+      "start": 96.16,
+      "end": 96.38,
+      "text": "get"
+    },
+    {
+      "start": 96.38,
+      "end": 96.64,
+      "text": "more"
+    },
+    {
+      "start": 96.64,
+      "end": 97.6,
+      "text": "orange"
+    },
+    {
+      "start": 97.6,
+      "end": 103.0,
+      "text": "okay"
+    }
+  ]
+}

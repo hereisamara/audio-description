@@ -1,0 +1,41 @@
+{
+  "metric": "LLM-AD-Eval",
+  "prompt_version": "autoad3-compatible-hardened-v1",
+  "score_range": [
+    0,
+    5
+  ],
+  "protocol_note": "AutoAD-III describes 1--5 in prose; its released prompt/schema accepts 0--5. Failures are excluded from the mean and reported separately.",
+  "source": {
+    "type": "temporal-vtt-alignment",
+    "candidate": "../lanta-results/ask-dad-qwen-gpu-6706653/work/ad-decisions.json",
+    "candidate_timing": "visual-event-preferred",
+    "reference": "inputs/ask-dad/reference-ad.vtt",
+    "candidate_cues": 5,
+    "reference_cues": 15,
+    "minimum_overlap_ratio": 0.1,
+    "unmatched_policy": "empty-reference"
+  },
+  "summary": {
+    "pairs": 5,
+    "pairs_with_reference": 5,
+    "alignment_coverage": 1.0,
+    "scored": 5,
+    "failures": 0,
+    "mean_score": 2.4,
+    "median_score": 2,
+    "distribution": {
+      "0": 0,
+      "1": 1,
+      "2": 3,
+      "3": 0,
+      "4": 0,
+      "5": 1
+    }
+  },
+  "judge": {
+    "backend": "openai-compatible",
+    "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+    "temperature": 0
+  }
+}

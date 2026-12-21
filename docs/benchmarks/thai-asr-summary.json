@@ -1,0 +1,47 @@
+{
+  "scope": "Single 304.41-second Thai PBS exercise episode, 14 Jan 2019. Transcription only; different model and segmentation configurations.",
+  "video_duration_seconds": 304.407166,
+  "reference": {
+    "cues": 24,
+    "speech_cues": 17,
+    "music_cues": 7,
+    "last_end_seconds": 302.02,
+    "normalized_speech_characters": 2789
+  },
+  "baseline": {
+    "model": "faster-whisper-small",
+    "elapsed_seconds": 311.569,
+    "edit_distance": 1854,
+    "corpus_cer": 0.6648
+  },
+  "typhoon": {
+    "model": "juti-ai/typhoon-asr-realtime-onnx",
+    "base_model": "typhoon-ai/typhoon-asr-realtime",
+    "runtime": "sherpa-onnx",
+    "device": "cpu",
+    "quantization": "int8",
+    "segmentation": "sherpa diarization turns, 120 ms padding, split at 29.5 s",
+    "elapsed_seconds": 2.397,
+    "segments": 24,
+    "normalized_reference_characters": 2789,
+    "normalized_prediction_characters": 2714,
+    "edit_distance": 223,
+    "corpus_cer": 0.08,
+    "macro_cue_cer": 0.1176,
+    "median_cue_cer": 0.0694,
+    "normalization": "Unicode NFC; normalize Thai sara am sequence; remove whitespace, punctuation, and symbols; preserve Thai combining marks",
+    "speech_timing": {
+      "overlap_seconds": 213.251,
+      "predicted_seconds": 219.902,
+      "reference_seconds": 215.46,
+      "precision": 0.9698,
+      "recall": 0.9897,
+      "f1": 0.9796
+    },
+    "notes": [
+      "Corpus CER is the primary transcription metric.",
+      "Macro cue CER uses any-overlap segment assignment for consistency with the Faster-Whisper baseline. It is inflated at two adjacent subtitle boundaries because a padded diarization chunk can overlap both cues and its complete text is then assigned to each cue.",
+      "ASR elapsed time excludes audio extraction and the separately measured 31.260-second diarization stage."
+    ]
+  }
+}

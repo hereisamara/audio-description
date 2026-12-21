@@ -1,0 +1,14 @@
+name: thai-audio
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11
+  - pip
+  - ffmpeg>=6
+  - deno
+  - numpy>=1.26,<3
+  - onnxruntime>=1.19
+  - pip:
+      - sherpa-onnx==2.0.3
+      - yt-dlp[default]
