@@ -6,6 +6,7 @@
   <title>AD Review Studio</title>
   <link rel="stylesheet" href="styles.css">
   <script defer src="app.js"></script>
+  <script defer src="comparison.js"></script>
 </head>
 <body>
   <header class="top">
@@ -115,7 +116,7 @@
         <label class="button quiet small-import">Import subtitle or JSON files<input id="files" type="file" multiple accept=".vtt,.srt,.json"></label>
       </section>
       <section class="panel" aria-labelledby="jobs-title">
-        <div class="panel-head"><h2 id="jobs-title">Generate AD</h2><span class="label">App host</span></div>
+        <div class="panel-head"><h2 id="jobs-title">Submit a job</h2><span class="label">App host</span></div>
         <div class="worker">
           <p id="worker-info" class="muted">Checking for a local worker…</p>
           <label>Compute device<select id="device"><option value="auto">Auto</option><option value="cpu">CPU</option><option value="cuda">NVIDIA CUDA</option></select></label>
@@ -133,6 +134,22 @@
         </div>
       </section>
     </div>
+    <section class="panel comparison" aria-labelledby="comparison-title">
+      <div class="panel-head"><div><p class="label">Measured results</p><h2 id="comparison-title">Job comparison</h2></div><button id="refresh-comparison" class="quiet">Refresh results</button></div>
+      <p class="comparison-note" id="comparison-note" role="status">Loading measured jobs…</p>
+      <div class="comparison-grid">
+        <div><h3>Processing time by stage <span class="muted">seconds · lower is faster</span></h3>
+          <div id="runtime-chart" class="job-chart" role="img" aria-label="Job processing time chart"></div>
+          <div class="chart-legend"><span>ASR</span><span>Vision</span><span>Cue preparation</span><span>TTS</span><span>Other</span></div></div>
+        <div><label class="metric-picker">Quality measurement<select id="quality-metric">
+          <option value="llm_ad_eval">AD semantic judge score · 0–5</option>
+          <option value="detected_speech_overlap_seconds">Detected dialogue overlap · seconds</option>
+          <option value="tts_fit_rate">TTS candidate fit rate · %</option></select></label>
+          <p id="quality-note" class="muted"></p><div id="quality-chart" class="job-chart" role="img" aria-label="Job quality measurements"></div></div>
+      </div>
+      <div class="comparison-table-wrap"><table class="comparison-table"><thead><tr><th>Job / input</th><th>Device / profile</th><th>Models</th><th>Time</th><th>Shots / scenes / cues</th><th>Quality evidence</th></tr></thead><tbody id="comparison-jobs"></tbody></table></div>
+      <p class="comparison-note">Semantic judge scores, timing checks and TTS fit measure different properties. They are not a single accuracy percentage. Historical runs are labelled; current Auto profiles can differ.</p>
+    </section>
   </main>
 </body>
 </html>

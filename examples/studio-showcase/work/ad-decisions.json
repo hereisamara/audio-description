@@ -1,0 +1,429 @@
+[
+  {
+    "gap_start": 0.2,
+    "gap_end": 14.450000000000001,
+    "decision": "AD",
+    "description": "A window with a view of a stone signpost for the U.S. Fish & Wildlife Service.",
+    "reason": "important_visual_detail",
+    "importance": 1.0,
+    "word_budget": 35,
+    "evidence_frames": [
+      "work/evidence-frames/gap-001/window-001/frame-01-0.000.jpg",
+      "work/evidence-frames/gap-001/window-001/frame-02-6.974.jpg"
+    ],
+    "evidence_timestamps": [
+      6.973633
+    ],
+    "event_start": 6.973633,
+    "event_end": 6.973633,
+    "event_timing_source": "model_frame_ids",
+    "preferred_cue_start": 7.123633000000001,
+    "placement_method": "event_aligned",
+    "tts_path": "work/narration/ad-001-try-1.wav",
+    "tts_duration": 5.024,
+    "tts_attempts": [
+      {
+        "description": "A window with a view of a stone signpost for the U.S. Fish & Wildlife Service.",
+        "duration_seconds": 5.024,
+        "available_seconds": 7.401,
+        "result": "event_aligned"
+      }
+    ],
+    "cue_start": 7.123633000000001,
+    "cue_end": 12.147633,
+    "description_ready_at": 6.973633,
+    "selected_window": 1,
+    "gap_index": 1,
+    "fallback_scene_id": null,
+    "overlaps_dialogue": false,
+    "dialogue_overlap_seconds": 0.0
+  },
+  {
+    "gap_start": 0.2,
+    "gap_end": 14.450000000000001,
+    "decision": "WAIT",
+    "description": "",
+    "reason": "no_safe_post_event_slot",
+    "importance": 1.0,
+    "word_budget": 35,
+    "evidence_frames": [
+      "work/evidence-frames/gap-001/window-002/frame-01-6.340.jpg",
+      "work/evidence-frames/gap-001/window-002/frame-02-14.214.jpg"
+    ],
+    "evidence_timestamps": [
+      14.2142
+    ],
+    "event_start": 14.2142,
+    "event_end": 14.2142,
+    "event_timing_source": "model_frame_ids",
+    "preferred_cue_start": 14.3642,
+    "placement_method": "unplaced",
+    "tts_path": "",
+    "tts_duration": 0.0,
+    "tts_attempts": [],
+    "cue_start": 0.0,
+    "cue_end": 0.0,
+    "description_ready_at": 14.2142,
+    "selected_window": 2,
+    "gap_index": 1,
+    "fallback_scene_id": null,
+    "overlaps_dialogue": false,
+    "dialogue_overlap_seconds": 0.0
+  },
+  {
+    "gap_start": 18.71,
+    "gap_end": 35.25,
+    "decision": "AD",
+    "description": "A hand holds a cluster of small, dark eggs in water, likely from a frog or toad.",
+    "reason": "important_visual_detail",
+    "importance": 1.0,
+    "word_budget": 41,
+    "evidence_frames": [
+      "work/evidence-frames/gap-002/window-001/frame-01-17.718.jpg",
+      "work/evidence-frames/gap-002/window-001/frame-02-18.719.jpg"
+    ],
+    "evidence_timestamps": [
+      18.7187
+    ],
+    "event_start": 18.7187,
+    "event_end": 18.7187,
+    "event_timing_source": "model_frame_ids",
+    "preferred_cue_start": 18.868699999999997,
+    "placement_method": "event_aligned",
+    "tts_path": "work/narration/ad-003-try-1.wav",
+    "tts_duration": 5.968,
+    "tts_attempts": [
+      {
+        "description": "A hand holds a cluster of small, dark eggs in water, likely from a frog or toad.",
+        "duration_seconds": 5.968,
+        "available_seconds": 16.39,
+        "result": "event_aligned"
+      }
+    ],
+    "cue_start": 18.868699999999997,
+    "cue_end": 24.836699999999997,
+    "description_ready_at": 18.7187,
+    "selected_window": 1,
+    "gap_index": 2,
+    "fallback_scene_id": null,
+    "overlaps_dialogue": false,
+    "dialogue_overlap_seconds": 0.0
+  },
+  {
+    "gap_start": 18.71,
+    "gap_end": 35.25,
+    "decision": "WAIT",
+    "description": "",
+    "reason": "ad_preparer_word_limit",
+    "importance": 1.0,
+    "word_budget": 41,
+    "evidence_frames": [
+      "work/evidence-frames/gap-002/window-002/frame-01-25.993.jpg",
+      "work/evidence-frames/gap-002/window-002/frame-02-33.367.jpg"
+    ],
+    "evidence_timestamps": [
+      33.366667
+    ],
+    "event_start": 33.366667,
+    "event_end": 33.366667,
+    "event_timing_source": "model_frame_ids",
+    "preferred_cue_start": 33.516667,
+    "placement_method": "unplaced",
+    "tts_path": "",
+    "tts_duration": 0.0,
+    "tts_attempts": [],
+    "cue_start": 0.0,
+    "cue_end": 0.0,
+    "description_ready_at": 33.366667,
+    "selected_window": 2,
+    "gap_index": 2,
+    "fallback_scene_id": null,
+    "overlaps_dialogue": false,
+    "dialogue_overlap_seconds": 0.0
+  },
+  {
+    "gap_start": 44.53,
+    "gap_end": 47.129999999999995,
+    "decision": "WAIT",
+    "description": "",
+    "reason": "ad_preparer_word_limit",
+    "importance": 1.0,
+    "word_budget": 6,
+    "evidence_frames": [
+      "work/evidence-frames/gap-003/window-001/frame-01-43.544.jpg",
+      "work/evidence-frames/gap-003/window-001/frame-02-44.544.jpg"
+    ],
+    "evidence_timestamps": [
+      44.5445
+    ],
+    "event_start": 44.5445,
+    "event_end": 44.5445,
+    "event_timing_source": "model_frame_ids",
+    "preferred_cue_start": 44.6945,
+    "placement_method": "unplaced",
+    "tts_path": "",
+    "tts_duration": 0.0,
+    "tts_attempts": [],
+    "cue_start": 0.0,
+    "cue_end": 0.0,
+    "description_ready_at": 44.5445,
+    "selected_window": 1,
+    "gap_index": 3,
+    "fallback_scene_id": null,
+    "overlaps_dialogue": false,
+    "dialogue_overlap_seconds": 0.0
+  },
+  {
+    "gap_start": 51.95,
+    "gap_end": 56.349999999999994,
+    "decision": "WAIT",
+    "description": "",
+    "reason": "no_safe_post_event_slot",
+    "importance": 1.0,
+    "word_budget": 10,
+    "evidence_frames": [
+      "work/evidence-frames/gap-004/window-001/frame-01-50.951.jpg",
+      "work/evidence-frames/gap-004/window-001/frame-02-56.089.jpg"
+    ],
+    "evidence_timestamps": [
+      56.089367
+    ],
+    "event_start": 56.089367,
+    "event_end": 56.089367,
+    "event_timing_source": "model_frame_ids",
+    "preferred_cue_start": 56.239367,
+    "placement_method": "unplaced",
+    "tts_path": "",
+    "tts_duration": 0.0,
+    "tts_attempts": [],
+    "cue_start": 0.0,
+    "cue_end": 0.0,
+    "description_ready_at": 56.089367,
+    "selected_window": 1,
+    "gap_index": 4,
+    "fallback_scene_id": null,
+    "overlaps_dialogue": false,
+    "dialogue_overlap_seconds": 0.0
+  },
+  {
+    "gap_start": 71.47,
+    "gap_end": 73.17,
+    "decision": "WAIT",
+    "description": "",
+    "reason": "ad_preparer_word_limit",
+    "importance": 1.0,
+    "word_budget": 4,
+    "evidence_frames": [
+      "work/evidence-frames/gap-005/window-001/frame-01-70.470.jpg",
+      "work/evidence-frames/gap-005/window-001/frame-02-71.471.jpg"
+    ],
+    "evidence_timestamps": [
+      71.4714
+    ],
+    "event_start": 71.4714,
+    "event_end": 71.4714,
+    "event_timing_source": "model_frame_ids",
+    "preferred_cue_start": 71.62140000000001,
+    "placement_method": "unplaced",
+    "tts_path": "",
+    "tts_duration": 0.0,
+    "tts_attempts": [],
+    "cue_start": 0.0,
+    "cue_end": 0.0,
+    "description_ready_at": 71.4714,
+    "selected_window": 1,
+    "gap_index": 5,
+    "fallback_scene_id": null,
+    "overlaps_dialogue": false,
+    "dialogue_overlap_seconds": 0.0
+  },
+  {
+    "gap_start": 76.19,
+    "gap_end": 78.57,
+    "decision": "WAIT",
+    "description": "",
+    "reason": "ad_preparer_word_limit",
+    "importance": 1.0,
+    "word_budget": 5,
+    "evidence_frames": [
+      "work/evidence-frames/gap-006/window-001/frame-01-75.175.jpg",
+      "work/evidence-frames/gap-006/window-001/frame-02-76.777.jpg"
+    ],
+    "evidence_timestamps": [
+      76.7767
+    ],
+    "event_start": 76.7767,
+    "event_end": 76.7767,
+    "event_timing_source": "model_frame_ids",
+    "preferred_cue_start": 76.92670000000001,
+    "placement_method": "unplaced",
+    "tts_path": "",
+    "tts_duration": 0.0,
+    "tts_attempts": [],
+    "cue_start": 0.0,
+    "cue_end": 0.0,
+    "description_ready_at": 76.7767,
+    "selected_window": 1,
+    "gap_index": 6,
+    "fallback_scene_id": null,
+    "overlaps_dialogue": false,
+    "dialogue_overlap_seconds": 0.0
+  },
+  {
+    "gap_start": 98.05,
+    "gap_end": 104.58,
+    "decision": "WAIT",
+    "description": "",
+    "reason": "ad_preparer_word_limit",
+    "importance": 1.0,
+    "word_budget": 16,
+    "evidence_frames": [
+      "work/evidence-frames/gap-007/window-001/frame-01-97.064.jpg",
+      "work/evidence-frames/gap-007/window-001/frame-02-103.670.jpg"
+    ],
+    "evidence_timestamps": [
+      103.670233
+    ],
+    "event_start": 103.670233,
+    "event_end": 103.670233,
+    "event_timing_source": "model_frame_ids",
+    "preferred_cue_start": 103.820233,
+    "placement_method": "unplaced",
+    "tts_path": "",
+    "tts_duration": 0.0,
+    "tts_attempts": [],
+    "cue_start": 0.0,
+    "cue_end": 0.0,
+    "description_ready_at": 103.670233,
+    "selected_window": 1,
+    "gap_index": 7,
+    "fallback_scene_id": null,
+    "overlaps_dialogue": false,
+    "dialogue_overlap_seconds": 0.0
+  },
+  {
+    "gap_start": 0.0,
+    "gap_end": 4.237566666666667,
+    "decision": "WAIT",
+    "description": "",
+    "reason": "ad_preparer_word_limit",
+    "importance": 1.0,
+    "word_budget": 10,
+    "evidence_frames": [
+      "work/evidence-frames/gap-008/window-001/frame-01-1.401.jpg",
+      "work/evidence-frames/gap-008/window-001/frame-02-2.769.jpg"
+    ],
+    "evidence_timestamps": [
+      1.4014,
+      2.769433
+    ],
+    "event_start": 1.4014,
+    "event_end": 2.769433,
+    "event_timing_source": "model_frame_ids",
+    "preferred_cue_start": 2.9194329999999997,
+    "placement_method": "unplaced",
+    "tts_path": "",
+    "tts_duration": 0.0,
+    "tts_attempts": [],
+    "cue_start": 0.0,
+    "cue_end": 0.0,
+    "description_ready_at": 2.769433,
+    "selected_window": 1,
+    "gap_index": 8,
+    "fallback_scene_id": 1,
+    "overlaps_dialogue": false,
+    "dialogue_overlap_seconds": 0.0
+  },
+  {
+    "gap_start": 6.973633333333334,
+    "gap_end": 14.2142,
+    "decision": "WAIT",
+    "description": "",
+    "reason": "no_in_window_evidence",
+    "importance": 0.0,
+    "word_budget": 12,
+    "evidence_frames": [
+      "work/evidence-frames/gap-009/window-001/frame-01-5.973.jpg",
+      "work/evidence-frames/gap-009/window-001/frame-02-6.974.jpg"
+    ],
+    "evidence_timestamps": [],
+    "event_start": null,
+    "event_end": null,
+    "event_timing_source": "none",
+    "preferred_cue_start": null,
+    "placement_method": "unplaced",
+    "tts_path": "",
+    "tts_duration": 0.0,
+    "tts_attempts": [],
+    "cue_start": 0.0,
+    "cue_end": 0.0,
+    "description_ready_at": null,
+    "selected_window": null,
+    "gap_index": 9,
+    "fallback_scene_id": 3,
+    "overlaps_dialogue": false,
+    "dialogue_overlap_seconds": 0.0
+  },
+  {
+    "gap_start": 56.08936666666667,
+    "gap_end": 72.08936666666668,
+    "decision": "WAIT",
+    "description": "",
+    "reason": "ad_preparer_ungrounded_rewrite",
+    "importance": 1.0,
+    "word_budget": 12,
+    "evidence_frames": [
+      "work/evidence-frames/gap-010/window-001/frame-01-55.088.jpg",
+      "work/evidence-frames/gap-010/window-001/frame-02-56.089.jpg"
+    ],
+    "evidence_timestamps": [
+      56.089367
+    ],
+    "event_start": 56.089367,
+    "event_end": 56.089367,
+    "event_timing_source": "model_frame_ids",
+    "preferred_cue_start": 56.239367,
+    "placement_method": "unplaced",
+    "tts_path": "",
+    "tts_duration": 0.0,
+    "tts_attempts": [],
+    "cue_start": 0.0,
+    "cue_end": 0.0,
+    "description_ready_at": 56.089367,
+    "selected_window": 1,
+    "gap_index": 10,
+    "fallback_scene_id": 5,
+    "overlaps_dialogue": false,
+    "dialogue_overlap_seconds": 0.0
+  },
+  {
+    "gap_start": 103.67023333333333,
+    "gap_end": 104.78,
+    "decision": "WAIT",
+    "description": "",
+    "reason": "no_in_window_evidence",
+    "importance": 0.0,
+    "word_budget": 2,
+    "evidence_frames": [
+      "work/evidence-frames/gap-011/window-001/frame-01-102.669.jpg",
+      "work/evidence-frames/gap-011/window-001/frame-02-103.670.jpg"
+    ],
+    "evidence_timestamps": [],
+    "event_start": null,
+    "event_end": null,
+    "event_timing_source": "none",
+    "preferred_cue_start": null,
+    "placement_method": "unplaced",
+    "tts_path": "",
+    "tts_duration": 0.0,
+    "tts_attempts": [],
+    "cue_start": 0.0,
+    "cue_end": 0.0,
+    "description_ready_at": null,
+    "selected_window": null,
+    "gap_index": 11,
+    "fallback_scene_id": 6,
+    "overlaps_dialogue": false,
+    "dialogue_overlap_seconds": 0.0
+  }
+]

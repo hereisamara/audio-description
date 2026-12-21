@@ -306,7 +306,7 @@ class Demo(ThreadingHTTPServer):
                   "tts_service": bool(self.tts_url), "tts_detail": tts_detail,
                   "thai_translation": bool(self.translator),
                   "models": False, "cuda": False, "worker": False, "example": self.example is not None,
-                  "profile": self.profile, "ad_preparer": bool(self.preparer_args)}
+                  "profile": self.profile, "ad_preparer": bool(self.preparer_args), "job_history": True}
         if self.job_store is not None:
             roles = self.job_store.active_workers()
             ready = {"whisper", "ad"} <= roles.keys()
@@ -352,6 +352,11 @@ class Demo(ThreadingHTTPServer):
                 "--device", device,
             ]
             try:
+                original = directory / "original.mp4"
+                try:
+                    os.link(video, original)
+                except OSError:
+                    shutil.copyfile(video, original)
                 args.extend(self.local_model_args(device))
                 args.extend(self.preparer_args)
                 with (directory / "job.log").open("w") as log:
@@ -359,8 +364,9 @@ class Demo(ThreadingHTTPServer):
                         args, cwd=self.repository, stdout=log, stderr=subprocess.STDOUT, timeout=3600,
                     )
                 self.jobs[job_id]["state"] = "finished" if result.returncode == 0 else "failed"
+                self.jobs[job_id]["stage"] = "complete" if result.returncode == 0 else "failed"
             except (OSError, ValueError, subprocess.TimeoutExpired) as error:
-                self.jobs[job_id].update(state="failed", error=str(error))
+                self.jobs[job_id].update(state="failed", stage="failed", error=str(error))
 
 
 class Handler(SimpleHTTPRequestHandler):
@@ -429,6 +435,11 @@ class Handler(SimpleHTTPRequestHandler):
         store = self.server.job_store
         if parts == ["api", "capabilities"]:
             self.reply(self.server.capabilities())
+        elif parts == ["api", "benchmarks"]:
+            from demo_app.benchmarks import collect
+            self.reply(collect(self.server))
+        elif store is None and parts == ["api", "jobs"]:
+            self.reply({"jobs": [{"id": identity, **job} for identity, job in reversed(list(self.server.jobs.items()))]})
         elif store is not None and parts == ["api", "jobs"]:
             self.reply({"jobs": [self.public_job(row) for row in store.recent()]})
         elif store is not None and len(parts) >= 3 and parts[:2] == ["api", "jobs"]:
@@ -715,7 +726,11 @@ class Handler(SimpleHTTPRequestHandler):
                 raise ValueError("A generation job is already active.")
             job_id = uuid4().hex
             (self.server.data / job_id).mkdir()
-            job = {"state": "queued", "host": caps["host"], "requested": requested, "device": device,
+            title = options.get("title", "")
+            title = title.strip()[:140] if isinstance(title, str) else ""
+            job = {"id": job_id, "title": title or video.name, "stage": "pipeline",
+                   "original": {"name": "original.mp4", "url": f"/result/{job_id}/original.mp4"},
+                   "state": "queued", "host": caps["host"], "requested": requested, "device": device,
                    "profile": profile,
                    "fallback": device == "cpu" and requested == "cuda"}
             self.server.jobs[job_id] = job

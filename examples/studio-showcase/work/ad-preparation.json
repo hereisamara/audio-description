@@ -1,0 +1,617 @@
+[
+  {
+    "decision_index": 1,
+    "shot_id": 2,
+    "anchor": 6.973633,
+    "dialogue_start": null,
+    "dialogue_end": null,
+    "context": {
+      "draft": "A window with a view of a stone signpost for the U.S. Fish & Wildlife Service.",
+      "max_words": 18,
+      "incomplete": false,
+      "dialogue": "",
+      "previous_dialogue": "",
+      "previous_ad": "",
+      "current_scene": {
+        "id": 2,
+        "start": 4.238,
+        "end": 6.974
+      },
+      "scene_previous_ads": [],
+      "identifying_dialogue": [],
+      "allowed_completions": [],
+      "available_seconds": 7.401
+    },
+    "completion_evidence": [],
+    "llm_input": {
+      "system_prompt": "You are the final editor of one audio-description cue. Read the input JSON as evidence. Describe the most useful visible detail that dialogue leaves out. If the same action and object are already described in dialogue, put WAIT in description. Unrelated dialogue leaves the visual draft usable. Rewrite the visual draft as one concise, natural sentence in third person and present tense. Use a visible action or position from the draft and preserve the verb's meaning. When dialogue supplies the speech, give priority to what the person visibly does. Drop secondary details or repeated information. The description may contain at most 18 words. Return a JSON object.\nThe safe narration slot is 7.40 seconds. Keep just the main visible action when time is tight. If it cannot fit, put WAIT in description.\nUse the draft's evidence and preserve who does the action. You may change verb inflections. Leave dialogue_reference empty and check for repetition.\nDraft: A person sets a bowl on the table. Dialogue: She sets a bowl on the table. Output: {\"description\":\"WAIT\",\"dialogue_reference\":\"\"}\nDraft: A person lifts a blue bowl from the counter. Dialogue: none. Max words: 5. Output: {\"description\":\"A person lifts a bowl.\",\"dialogue_reference\":\"\"}\nDraft: A child stands beside a bench while a man talks. Dialogue: Please wait. Max words: 8. Output: {\"description\":\"A child stands beside a bench.\",\"dialogue_reference\":\"\"}",
+      "user_prompt": "{\"draft\": \"A window with a view of a stone signpost for the U.S. Fish & Wildlife Service.\", \"max_words\": 18, \"incomplete\": false, \"dialogue\": \"\", \"previous_dialogue\": \"\", \"previous_ad\": \"\", \"current_scene\": {\"id\": 2, \"start\": 4.238, \"end\": 6.974}, \"scene_previous_ads\": [], \"identifying_dialogue\": [], \"allowed_completions\": [], \"available_seconds\": 7.401}",
+      "response_schema": {
+        "type": "object",
+        "properties": {
+          "description": {
+            "type": "string"
+          },
+          "dialogue_reference": {
+            "const": ""
+          }
+        },
+        "required": [
+          "description",
+          "dialogue_reference"
+        ],
+        "additionalProperties": false
+      },
+      "generation": {
+        "context_tokens": 2048,
+        "reasoning_tokens": 0,
+        "final_tokens": 72
+      }
+    },
+    "raw_output": "{\"description\":\"A window shows a stone signpost.\",\"dialogue_reference\":\"\"}",
+    "suggestion": "A window shows a stone signpost.",
+    "rewrite_rejection": "ad_preparer_ungrounded_rewrite",
+    "dialogue_reference": "",
+    "error": null,
+    "description": "A window with a view of a stone signpost for the U.S. Fish & Wildlife Service.",
+    "status": "fallback",
+    "hold_reason": null,
+    "elapsed_seconds": 10.126489
+  },
+  {
+    "decision_index": 2,
+    "shot_id": 4,
+    "anchor": 14.2142,
+    "dialogue_start": null,
+    "dialogue_end": null,
+    "context": {
+      "draft": "A hand holds a cluster of small, spotted frogs in water, with text overlay indicating 'Oregon Spotted Frog in Central Oregon'.",
+      "max_words": 0,
+      "incomplete": false,
+      "dialogue": "",
+      "previous_dialogue": "",
+      "previous_ad": "A window with a view of a stone signpost for the U.S. Fish & Wildlife Service.",
+      "current_scene": {
+        "id": 4,
+        "start": 14.214,
+        "end": 56.089
+      },
+      "scene_previous_ads": [],
+      "identifying_dialogue": [],
+      "allowed_completions": [],
+      "available_seconds": 0.161
+    },
+    "completion_evidence": [],
+    "llm_input": null,
+    "raw_output": "",
+    "suggestion": "",
+    "rewrite_rejection": null,
+    "dialogue_reference": "",
+    "error": null,
+    "description": "",
+    "status": "wait",
+    "hold_reason": "no_safe_post_event_slot",
+    "elapsed_seconds": 1.6e-05
+  },
+  {
+    "decision_index": 3,
+    "shot_id": 4,
+    "anchor": 18.7187,
+    "dialogue_start": 14.9,
+    "dialogue_end": 18.26,
+    "context": {
+      "draft": "A hand holds a cluster of small, dark eggs in water, likely from a frog or toad.",
+      "max_words": 18,
+      "incomplete": false,
+      "dialogue": "an example of an egg mass that was more recently laid, probably within the",
+      "previous_dialogue": "",
+      "previous_ad": "A window with a view of a stone signpost for the U.S. Fish & Wildlife Service.",
+      "current_scene": {
+        "id": 4,
+        "start": 14.214,
+        "end": 56.089
+      },
+      "scene_previous_ads": [],
+      "identifying_dialogue": [
+        "an example of an egg mass that was more recently laid probably within the"
+      ],
+      "allowed_completions": [],
+      "available_seconds": 16.39
+    },
+    "completion_evidence": [],
+    "llm_input": {
+      "system_prompt": "You are the final editor of one audio-description cue. Read the input JSON as evidence. Describe the most useful visible detail that dialogue leaves out. If the same action and object are already described in dialogue, put WAIT in description. Unrelated dialogue leaves the visual draft usable. Rewrite the visual draft as one concise, natural sentence in third person and present tense. Use a visible action or position from the draft and preserve the verb's meaning. When dialogue supplies the speech, give priority to what the person visibly does. Drop secondary details or repeated information. The description may contain at most 18 words. Return a JSON object.\nThe safe narration slot is 16.39 seconds. Keep just the main visible action when time is tight. If it cannot fit, put WAIT in description.\nUse previous_dialogue and earlier prepared AD to follow the scene and prefer a new visible detail. The current draft and identifying_dialogue establish what is visible now. Set an object name from current identifying_dialogue only. Earlier prepared cues are candidates for narration.\nIf identifying_dialogue names the object visibly held or shown, use that name in place of a vague or mistaken label. Describe what the person does with it and copy the exact noun phrase without its article into dialogue_reference. A spoken name leaves the visible action worth describing. Otherwise use words from the draft and leave dialogue_reference empty.\nDraft: A hand is visible with dirt and debris on it. Identifying dialogue: an example of a cluster of tiny seeds that we collected. Output: {\"description\":\"A person shows a cluster of tiny seeds.\",\"dialogue_reference\":\"cluster of tiny seeds\"}",
+      "user_prompt": "{\"draft\": \"A hand holds a cluster of small, dark eggs in water, likely from a frog or toad.\", \"max_words\": 18, \"incomplete\": false, \"dialogue\": \"an example of an egg mass that was more recently laid, probably within the\", \"previous_dialogue\": \"\", \"previous_ad\": \"A window with a view of a stone signpost for the U.S. Fish & Wildlife Service.\", \"current_scene\": {\"id\": 4, \"start\": 14.214, \"end\": 56.089}, \"scene_previous_ads\": [], \"identifying_dialogue\": [\"an example of an egg mass that was more recently laid probably within the\"], \"allowed_completions\": [], \"available_seconds\": 16.39}",
+      "response_schema": {
+        "type": "object",
+        "properties": {
+          "description": {
+            "type": "string"
+          },
+          "dialogue_reference": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "description",
+          "dialogue_reference"
+        ],
+        "additionalProperties": false
+      },
+      "generation": {
+        "context_tokens": 2048,
+        "reasoning_tokens": 0,
+        "final_tokens": 72
+      }
+    },
+    "raw_output": "{\"description\":\"A person holds a cluster of small dark eggs in water.\",\"dialogue_reference\":\"cluster of small dark eggs\"}",
+    "suggestion": "A person holds a cluster of small dark eggs in water.",
+    "rewrite_rejection": "ad_preparer_ungrounded_rewrite",
+    "dialogue_reference": "",
+    "error": null,
+    "description": "A hand holds a cluster of small, dark eggs in water, likely from a frog or toad.",
+    "status": "fallback",
+    "hold_reason": null,
+    "elapsed_seconds": 5.127233
+  },
+  {
+    "decision_index": 4,
+    "shot_id": 4,
+    "anchor": 33.366667,
+    "dialogue_start": null,
+    "dialogue_end": null,
+    "context": {
+      "draft": "A hand holds a cluster of small, dark aquatic creatures in water, likely tadpoles or frog eggs, near a window.",
+      "max_words": 4,
+      "incomplete": false,
+      "dialogue": "",
+      "previous_dialogue": "an example of an egg mass that was more recently laid, probably within the",
+      "previous_ad": "A hand holds a cluster of small, dark eggs in water, likely from a frog or toad.",
+      "current_scene": {
+        "id": 4,
+        "start": 14.214,
+        "end": 56.089
+      },
+      "scene_previous_ads": [
+        {
+          "time": 18.719,
+          "text": "A hand holds a cluster of small, dark eggs in water, likely from a frog or toad."
+        }
+      ],
+      "identifying_dialogue": [],
+      "allowed_completions": [],
+      "available_seconds": 1.808
+    },
+    "completion_evidence": [],
+    "llm_input": {
+      "system_prompt": "You are the final editor of one audio-description cue. Read the input JSON as evidence. Describe the most useful visible detail that dialogue leaves out. If the same action and object are already described in dialogue, put WAIT in description. Unrelated dialogue leaves the visual draft usable. Rewrite the visual draft as one concise, natural sentence in third person and present tense. Use a visible action or position from the draft and preserve the verb's meaning. When dialogue supplies the speech, give priority to what the person visibly does. Drop secondary details or repeated information. The description may contain at most 4 words. Return a JSON object.\nThe safe narration slot is 1.81 seconds. Keep just the main visible action when time is tight. If it cannot fit, put WAIT in description.\nUse previous_dialogue and earlier prepared AD to follow the scene and prefer a new visible detail. The current draft and identifying_dialogue establish what is visible now. Set an object name from current identifying_dialogue only. Earlier prepared cues are candidates for narration.\nUse the draft's evidence and preserve who does the action. You may change verb inflections. Leave dialogue_reference empty and check for repetition.\nDraft: A person sets a bowl on the table. Dialogue: She sets a bowl on the table. Output: {\"description\":\"WAIT\",\"dialogue_reference\":\"\"}\nDraft: A person lifts a blue bowl from the counter. Dialogue: none. Max words: 5. Output: {\"description\":\"A person lifts a bowl.\",\"dialogue_reference\":\"\"}\nDraft: A child stands beside a bench while a man talks. Dialogue: Please wait. Max words: 8. Output: {\"description\":\"A child stands beside a bench.\",\"dialogue_reference\":\"\"}",
+      "user_prompt": "{\"draft\": \"A hand holds a cluster of small, dark aquatic creatures in water, likely tadpoles or frog eggs, near a window.\", \"max_words\": 4, \"incomplete\": false, \"dialogue\": \"\", \"previous_dialogue\": \"an example of an egg mass that was more recently laid, probably within the\", \"previous_ad\": \"A hand holds a cluster of small, dark eggs in water, likely from a frog or toad.\", \"current_scene\": {\"id\": 4, \"start\": 14.214, \"end\": 56.089}, \"scene_previous_ads\": [{\"time\": 18.719, \"text\": \"A hand holds a cluster of small, dark eggs in water, likely from a frog or toad.\"}], \"identifying_dialogue\": [], \"allowed_completions\": [], \"available_seconds\": 1.808}",
+      "response_schema": {
+        "type": "object",
+        "properties": {
+          "description": {
+            "type": "string"
+          },
+          "dialogue_reference": {
+            "const": ""
+          }
+        },
+        "required": [
+          "description",
+          "dialogue_reference"
+        ],
+        "additionalProperties": false
+      },
+      "generation": {
+        "context_tokens": 2048,
+        "reasoning_tokens": 0,
+        "final_tokens": 72
+      }
+    },
+    "raw_output": "{\"description\":\"A hand holds aquatic creatures near a window.\",\"dialogue_reference\":\"\"}",
+    "suggestion": "A hand holds aquatic creatures near a window.",
+    "rewrite_rejection": "ad_preparer_word_limit",
+    "dialogue_reference": "",
+    "error": null,
+    "description": "",
+    "status": "wait",
+    "hold_reason": "ad_preparer_word_limit",
+    "elapsed_seconds": 6.156016
+  },
+  {
+    "decision_index": 5,
+    "shot_id": 4,
+    "anchor": 44.5445,
+    "dialogue_start": 37.66,
+    "dialogue_end": 44.08,
+    "context": {
+      "draft": "A hand reaches into water to touch a large cluster of tadpoles in an egg mass.",
+      "max_words": 6,
+      "incomplete": false,
+      "dialogue": "Mass is a big one. That was laid by a big female, maybe a couple of egg masses in there,",
+      "previous_dialogue": "an example of an egg mass that was more recently laid, probably within the over",
+      "previous_ad": "A hand holds a cluster of small, dark eggs in water, likely from a frog or toad.",
+      "current_scene": {
+        "id": 4,
+        "start": 14.214,
+        "end": 56.089
+      },
+      "scene_previous_ads": [
+        {
+          "time": 18.719,
+          "text": "A hand holds a cluster of small, dark eggs in water, likely from a frog or toad."
+        }
+      ],
+      "identifying_dialogue": [],
+      "allowed_completions": [],
+      "available_seconds": 2.45
+    },
+    "completion_evidence": [],
+    "llm_input": {
+      "system_prompt": "You are the final editor of one audio-description cue. Read the input JSON as evidence. Describe the most useful visible detail that dialogue leaves out. If the same action and object are already described in dialogue, put WAIT in description. Unrelated dialogue leaves the visual draft usable. Rewrite the visual draft as one concise, natural sentence in third person and present tense. Use a visible action or position from the draft and preserve the verb's meaning. When dialogue supplies the speech, give priority to what the person visibly does. Drop secondary details or repeated information. The description may contain at most 6 words. Return a JSON object.\nThe safe narration slot is 2.45 seconds. Keep just the main visible action when time is tight. If it cannot fit, put WAIT in description.\nUse previous_dialogue and earlier prepared AD to follow the scene and prefer a new visible detail. The current draft and identifying_dialogue establish what is visible now. Set an object name from current identifying_dialogue only. Earlier prepared cues are candidates for narration.\nUse the draft's evidence and preserve who does the action. You may change verb inflections. Leave dialogue_reference empty and check for repetition.\nDraft: A person sets a bowl on the table. Dialogue: She sets a bowl on the table. Output: {\"description\":\"WAIT\",\"dialogue_reference\":\"\"}\nDraft: A person lifts a blue bowl from the counter. Dialogue: none. Max words: 5. Output: {\"description\":\"A person lifts a bowl.\",\"dialogue_reference\":\"\"}\nDraft: A child stands beside a bench while a man talks. Dialogue: Please wait. Max words: 8. Output: {\"description\":\"A child stands beside a bench.\",\"dialogue_reference\":\"\"}",
+      "user_prompt": "{\"draft\": \"A hand reaches into water to touch a large cluster of tadpoles in an egg mass.\", \"max_words\": 6, \"incomplete\": false, \"dialogue\": \"Mass is a big one. That was laid by a big female, maybe a couple of egg masses in there,\", \"previous_dialogue\": \"an example of an egg mass that was more recently laid, probably within the over\", \"previous_ad\": \"A hand holds a cluster of small, dark eggs in water, likely from a frog or toad.\", \"current_scene\": {\"id\": 4, \"start\": 14.214, \"end\": 56.089}, \"scene_previous_ads\": [{\"time\": 18.719, \"text\": \"A hand holds a cluster of small, dark eggs in water, likely from a frog or toad.\"}], \"identifying_dialogue\": [], \"allowed_completions\": [], \"available_seconds\": 2.45}",
+      "response_schema": {
+        "type": "object",
+        "properties": {
+          "description": {
+            "type": "string"
+          },
+          "dialogue_reference": {
+            "const": ""
+          }
+        },
+        "required": [
+          "description",
+          "dialogue_reference"
+        ],
+        "additionalProperties": false
+      },
+      "generation": {
+        "context_tokens": 2048,
+        "reasoning_tokens": 0,
+        "final_tokens": 72
+      }
+    },
+    "raw_output": "{\"description\":\"A hand reaches into water to touch tadpoles.\",\"dialogue_reference\":\"\"}",
+    "suggestion": "A hand reaches into water to touch tadpoles.",
+    "rewrite_rejection": "ad_preparer_word_limit",
+    "dialogue_reference": "",
+    "error": null,
+    "description": "",
+    "status": "wait",
+    "hold_reason": "ad_preparer_word_limit",
+    "elapsed_seconds": 5.662839
+  },
+  {
+    "decision_index": 6,
+    "shot_id": 5,
+    "anchor": 56.089367,
+    "dialogue_start": null,
+    "dialogue_end": null,
+    "context": {
+      "draft": "A hand reaches into water, revealing a large mass of frog eggs and tadpoles in the gelatinous substance.",
+      "max_words": 0,
+      "incomplete": false,
+      "dialogue": "",
+      "previous_dialogue": "over here. Mass is a big one. That was laid by a big female, maybe a couple of egg masses in there, They don't move a whole lot when they're still in the gelatinous",
+      "previous_ad": "A hand holds a cluster of small, dark eggs in water, likely from a frog or toad.",
+      "current_scene": {
+        "id": 5,
+        "start": 56.089,
+        "end": 103.67
+      },
+      "scene_previous_ads": [],
+      "identifying_dialogue": [],
+      "allowed_completions": [],
+      "available_seconds": 0.186
+    },
+    "completion_evidence": [],
+    "llm_input": null,
+    "raw_output": "",
+    "suggestion": "",
+    "rewrite_rejection": null,
+    "dialogue_reference": "",
+    "error": null,
+    "description": "",
+    "status": "wait",
+    "hold_reason": "no_safe_post_event_slot",
+    "elapsed_seconds": 8e-06
+  },
+  {
+    "decision_index": 7,
+    "shot_id": 5,
+    "anchor": 71.4714,
+    "dialogue_start": 63.52,
+    "dialogue_end": 71.02,
+    "context": {
+      "draft": "A person holds a small, dark frog in their hands, with mud on the skin, in a natural setting.",
+      "max_words": 3,
+      "incomplete": false,
+      "dialogue": "this is a location where whole bunch of egg masses were laid last year, so he's probably enjoying the oxbow here",
+      "previous_dialogue": "a couple of egg masses in there, They don't move a whole lot when they're still in the gelatinous Okay, so here's a little juvenile spotted frog, looks like he's about a year old,",
+      "previous_ad": "A hand holds a cluster of small, dark eggs in water, likely from a frog or toad.",
+      "current_scene": {
+        "id": 5,
+        "start": 56.089,
+        "end": 103.67
+      },
+      "scene_previous_ads": [],
+      "identifying_dialogue": [
+        "this is a location where whole bunch of egg masses were laid last year"
+      ],
+      "allowed_completions": [],
+      "available_seconds": 1.55
+    },
+    "completion_evidence": [],
+    "llm_input": {
+      "system_prompt": "You are the final editor of one audio-description cue. Read the input JSON as evidence. Describe the most useful visible detail that dialogue leaves out. If the same action and object are already described in dialogue, put WAIT in description. Unrelated dialogue leaves the visual draft usable. Rewrite the visual draft as one concise, natural sentence in third person and present tense. Use a visible action or position from the draft and preserve the verb's meaning. When dialogue supplies the speech, give priority to what the person visibly does. Drop secondary details or repeated information. The description may contain at most 3 words. Return a JSON object.\nThe safe narration slot is 1.55 seconds. Keep just the main visible action when time is tight. If it cannot fit, put WAIT in description.\nUse previous_dialogue and earlier prepared AD to follow the scene and prefer a new visible detail. The current draft and identifying_dialogue establish what is visible now. Set an object name from current identifying_dialogue only. Earlier prepared cues are candidates for narration.\nIf identifying_dialogue names the object visibly held or shown, use that name in place of a vague or mistaken label. Describe what the person does with it and copy the exact noun phrase without its article into dialogue_reference. A spoken name leaves the visible action worth describing. Otherwise use words from the draft and leave dialogue_reference empty.\nDraft: A hand is visible with dirt and debris on it. Identifying dialogue: an example of a cluster of tiny seeds that we collected. Output: {\"description\":\"A person shows a cluster of tiny seeds.\",\"dialogue_reference\":\"cluster of tiny seeds\"}",
+      "user_prompt": "{\"draft\": \"A person holds a small, dark frog in their hands, with mud on the skin, in a natural setting.\", \"max_words\": 3, \"incomplete\": false, \"dialogue\": \"this is a location where whole bunch of egg masses were laid last year, so he's probably enjoying the oxbow here\", \"previous_dialogue\": \"a couple of egg masses in there, They don't move a whole lot when they're still in the gelatinous Okay, so here's a little juvenile spotted frog, looks like he's about a year old,\", \"previous_ad\": \"A hand holds a cluster of small, dark eggs in water, likely from a frog or toad.\", \"current_scene\": {\"id\": 5, \"start\": 56.089, \"end\": 103.67}, \"scene_previous_ads\": [], \"identifying_dialogue\": [\"this is a location where whole bunch of egg masses were laid last year\"], \"allowed_completions\": [], \"available_seconds\": 1.55}",
+      "response_schema": {
+        "type": "object",
+        "properties": {
+          "description": {
+            "type": "string"
+          },
+          "dialogue_reference": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "description",
+          "dialogue_reference"
+        ],
+        "additionalProperties": false
+      },
+      "generation": {
+        "context_tokens": 2048,
+        "reasoning_tokens": 0,
+        "final_tokens": 72
+      }
+    },
+    "raw_output": "{\"description\":\"A person holds a small frog\",\"dialogue_reference\":\"small frog\"}",
+    "suggestion": "A person holds a small frog",
+    "rewrite_rejection": "ad_preparer_word_limit",
+    "dialogue_reference": "",
+    "error": null,
+    "description": "",
+    "status": "wait",
+    "hold_reason": "ad_preparer_word_limit",
+    "elapsed_seconds": 5.712204
+  },
+  {
+    "decision_index": 8,
+    "shot_id": 5,
+    "anchor": 76.7767,
+    "dialogue_start": 68.78,
+    "dialogue_end": 75.74,
+    "context": {
+      "draft": "A small, dark frog rests in a person's cupped hands, surrounded by soil and mud.",
+      "max_words": 4,
+      "incomplete": false,
+      "dialogue": "probably enjoying the oxbow here living a good life here on Crescent",
+      "previous_dialogue": "still in the gelatinous Okay, so here's a little juvenile spotted frog, looks like he's about a year old, and this is a location where whole bunch of egg masses were laid last year, so he's",
+      "previous_ad": "A hand holds a cluster of small, dark eggs in water, likely from a frog or toad.",
+      "current_scene": {
+        "id": 5,
+        "start": 56.089,
+        "end": 103.67
+      },
+      "scene_previous_ads": [],
+      "identifying_dialogue": [],
+      "allowed_completions": [],
+      "available_seconds": 1.718
+    },
+    "completion_evidence": [],
+    "llm_input": {
+      "system_prompt": "You are the final editor of one audio-description cue. Read the input JSON as evidence. Describe the most useful visible detail that dialogue leaves out. If the same action and object are already described in dialogue, put WAIT in description. Unrelated dialogue leaves the visual draft usable. Rewrite the visual draft as one concise, natural sentence in third person and present tense. Use a visible action or position from the draft and preserve the verb's meaning. When dialogue supplies the speech, give priority to what the person visibly does. Drop secondary details or repeated information. The description may contain at most 4 words. Return a JSON object.\nThe safe narration slot is 1.72 seconds. Keep just the main visible action when time is tight. If it cannot fit, put WAIT in description.\nUse previous_dialogue and earlier prepared AD to follow the scene and prefer a new visible detail. The current draft and identifying_dialogue establish what is visible now. Set an object name from current identifying_dialogue only. Earlier prepared cues are candidates for narration.\nUse the draft's evidence and preserve who does the action. You may change verb inflections. Leave dialogue_reference empty and check for repetition.\nDraft: A person sets a bowl on the table. Dialogue: She sets a bowl on the table. Output: {\"description\":\"WAIT\",\"dialogue_reference\":\"\"}\nDraft: A person lifts a blue bowl from the counter. Dialogue: none. Max words: 5. Output: {\"description\":\"A person lifts a bowl.\",\"dialogue_reference\":\"\"}\nDraft: A child stands beside a bench while a man talks. Dialogue: Please wait. Max words: 8. Output: {\"description\":\"A child stands beside a bench.\",\"dialogue_reference\":\"\"}",
+      "user_prompt": "{\"draft\": \"A small, dark frog rests in a person's cupped hands, surrounded by soil and mud.\", \"max_words\": 4, \"incomplete\": false, \"dialogue\": \"probably enjoying the oxbow here living a good life here on Crescent\", \"previous_dialogue\": \"still in the gelatinous Okay, so here's a little juvenile spotted frog, looks like he's about a year old, and this is a location where whole bunch of egg masses were laid last year, so he's\", \"previous_ad\": \"A hand holds a cluster of small, dark eggs in water, likely from a frog or toad.\", \"current_scene\": {\"id\": 5, \"start\": 56.089, \"end\": 103.67}, \"scene_previous_ads\": [], \"identifying_dialogue\": [], \"allowed_completions\": [], \"available_seconds\": 1.718}",
+      "response_schema": {
+        "type": "object",
+        "properties": {
+          "description": {
+            "type": "string"
+          },
+          "dialogue_reference": {
+            "const": ""
+          }
+        },
+        "required": [
+          "description",
+          "dialogue_reference"
+        ],
+        "additionalProperties": false
+      },
+      "generation": {
+        "context_tokens": 2048,
+        "reasoning_tokens": 0,
+        "final_tokens": 72
+      }
+    },
+    "raw_output": "{\"description\":\"A frog rests in a hand.\",\"dialogue_reference\":\"\"}",
+    "suggestion": "A frog rests in a hand.",
+    "rewrite_rejection": "ad_preparer_word_limit",
+    "dialogue_reference": "",
+    "error": null,
+    "description": "",
+    "status": "wait",
+    "hold_reason": "ad_preparer_word_limit",
+    "elapsed_seconds": 5.448325
+  },
+  {
+    "decision_index": 9,
+    "shot_id": 10,
+    "anchor": 103.670233,
+    "dialogue_start": null,
+    "dialogue_end": null,
+    "context": {
+      "draft": "A close-up of a person's hands holding a small, green frog in a grassy area.",
+      "max_words": 2,
+      "incomplete": false,
+      "dialogue": "",
+      "previous_dialogue": "the ragged spots on their back, but as they get older, legs become more orange. See, they've got a little said he's got orange legs there but as he gets older they're gonna get more orange",
+      "previous_ad": "A hand holds a cluster of small, dark eggs in water, likely from a frog or toad.",
+      "current_scene": {
+        "id": 5,
+        "start": 56.089,
+        "end": 103.67
+      },
+      "scene_previous_ads": [],
+      "identifying_dialogue": [],
+      "allowed_completions": [],
+      "available_seconds": 0.835
+    },
+    "completion_evidence": [],
+    "llm_input": {
+      "system_prompt": "You are the final editor of one audio-description cue. Read the input JSON as evidence. Describe the most useful visible detail that dialogue leaves out. If the same action and object are already described in dialogue, put WAIT in description. Unrelated dialogue leaves the visual draft usable. Rewrite the visual draft as one concise, natural sentence in third person and present tense. Use a visible action or position from the draft and preserve the verb's meaning. When dialogue supplies the speech, give priority to what the person visibly does. Drop secondary details or repeated information. The description may contain at most 2 words. Return a JSON object.\nThe safe narration slot is 0.83 seconds. Keep just the main visible action when time is tight. If it cannot fit, put WAIT in description.\nUse previous_dialogue and earlier prepared AD to follow the scene and prefer a new visible detail. The current draft and identifying_dialogue establish what is visible now. Set an object name from current identifying_dialogue only. Earlier prepared cues are candidates for narration.\nUse the draft's evidence and preserve who does the action. You may change verb inflections. Leave dialogue_reference empty and check for repetition.\nDraft: A person sets a bowl on the table. Dialogue: She sets a bowl on the table. Output: {\"description\":\"WAIT\",\"dialogue_reference\":\"\"}\nDraft: A person lifts a blue bowl from the counter. Dialogue: none. Max words: 5. Output: {\"description\":\"A person lifts a bowl.\",\"dialogue_reference\":\"\"}\nDraft: A child stands beside a bench while a man talks. Dialogue: Please wait. Max words: 8. Output: {\"description\":\"A child stands beside a bench.\",\"dialogue_reference\":\"\"}",
+      "user_prompt": "{\"draft\": \"A close-up of a person's hands holding a small, green frog in a grassy area.\", \"max_words\": 2, \"incomplete\": false, \"dialogue\": \"\", \"previous_dialogue\": \"the ragged spots on their back, but as they get older, legs become more orange. See, they've got a little said he's got orange legs there but as he gets older they're gonna get more orange\", \"previous_ad\": \"A hand holds a cluster of small, dark eggs in water, likely from a frog or toad.\", \"current_scene\": {\"id\": 5, \"start\": 56.089, \"end\": 103.67}, \"scene_previous_ads\": [], \"identifying_dialogue\": [], \"allowed_completions\": [], \"available_seconds\": 0.835}",
+      "response_schema": {
+        "type": "object",
+        "properties": {
+          "description": {
+            "type": "string"
+          },
+          "dialogue_reference": {
+            "const": ""
+          }
+        },
+        "required": [
+          "description",
+          "dialogue_reference"
+        ],
+        "additionalProperties": false
+      },
+      "generation": {
+        "context_tokens": 2048,
+        "reasoning_tokens": 0,
+        "final_tokens": 72
+      }
+    },
+    "raw_output": "{\"description\":\"A person holds a frog.\",\"dialogue_reference\":\"\"}",
+    "suggestion": "A person holds a frog.",
+    "rewrite_rejection": "ad_preparer_word_limit",
+    "dialogue_reference": "",
+    "error": null,
+    "description": "",
+    "status": "wait",
+    "hold_reason": "ad_preparer_word_limit",
+    "elapsed_seconds": 6.743682
+  },
+  {
+    "decision_index": 10,
+    "shot_id": 1,
+    "anchor": 2.769433,
+    "dialogue_start": null,
+    "dialogue_end": null,
+    "context": {
+      "draft": "A large yellow sun is rising above orange hills.",
+      "max_words": 3,
+      "incomplete": false,
+      "dialogue": "",
+      "previous_dialogue": "",
+      "previous_ad": "",
+      "current_scene": {
+        "id": 1,
+        "start": 0.0,
+        "end": 4.238
+      },
+      "scene_previous_ads": [],
+      "identifying_dialogue": [],
+      "allowed_completions": [],
+      "available_seconds": 1.393
+    },
+    "completion_evidence": [],
+    "llm_input": {
+      "system_prompt": "You are the final editor of one audio-description cue. Read the input JSON as evidence. Describe the most useful visible detail that dialogue leaves out. If the same action and object are already described in dialogue, put WAIT in description. Unrelated dialogue leaves the visual draft usable. Rewrite the visual draft as one concise, natural sentence in third person and present tense. Use a visible action or position from the draft and preserve the verb's meaning. When dialogue supplies the speech, give priority to what the person visibly does. Drop secondary details or repeated information. The description may contain at most 3 words. Return a JSON object.\nThe safe narration slot is 1.39 seconds. Keep just the main visible action when time is tight. If it cannot fit, put WAIT in description.\nUse the draft's evidence and preserve who does the action. You may change verb inflections. Leave dialogue_reference empty and check for repetition.\nDraft: A person sets a bowl on the table. Dialogue: She sets a bowl on the table. Output: {\"description\":\"WAIT\",\"dialogue_reference\":\"\"}\nDraft: A person lifts a blue bowl from the counter. Dialogue: none. Max words: 5. Output: {\"description\":\"A person lifts a bowl.\",\"dialogue_reference\":\"\"}\nDraft: A child stands beside a bench while a man talks. Dialogue: Please wait. Max words: 8. Output: {\"description\":\"A child stands beside a bench.\",\"dialogue_reference\":\"\"}",
+      "user_prompt": "{\"draft\": \"A large yellow sun is rising above orange hills.\", \"max_words\": 3, \"incomplete\": false, \"dialogue\": \"\", \"previous_dialogue\": \"\", \"previous_ad\": \"\", \"current_scene\": {\"id\": 1, \"start\": 0.0, \"end\": 4.238}, \"scene_previous_ads\": [], \"identifying_dialogue\": [], \"allowed_completions\": [], \"available_seconds\": 1.393}",
+      "response_schema": {
+        "type": "object",
+        "properties": {
+          "description": {
+            "type": "string"
+          },
+          "dialogue_reference": {
+            "const": ""
+          }
+        },
+        "required": [
+          "description",
+          "dialogue_reference"
+        ],
+        "additionalProperties": false
+      },
+      "generation": {
+        "context_tokens": 2048,
+        "reasoning_tokens": 0,
+        "final_tokens": 72
+      }
+    },
+    "raw_output": "{\"description\":\"A sun rises above hills.\",\"dialogue_reference\":\"\"}",
+    "suggestion": "A sun rises above hills.",
+    "rewrite_rejection": "ad_preparer_word_limit",
+    "dialogue_reference": "",
+    "error": null,
+    "description": "",
+    "status": "wait",
+    "hold_reason": "ad_preparer_word_limit",
+    "elapsed_seconds": 7.496057
+  },
+  {
+    "decision_index": 12,
+    "shot_id": 5,
+    "anchor": 56.089367,
+    "dialogue_start": null,
+    "dialogue_end": null,
+    "context": {
+      "draft": "A hand reaches into the water, touching a large, gelatinous mass of frog eggs in a pond.",
+      "max_words": 12,
+      "incomplete": false,
+      "dialogue": "",
+      "previous_dialogue": "over here. Mass is a big one. That was laid by a big female, maybe a couple of egg masses in there, They don't move a whole lot when they're still in the gelatinous",
+      "previous_ad": "",
+      "current_scene": {
+        "id": 5,
+        "start": 56.089,
+        "end": 103.67
+      },
+      "scene_previous_ads": [],
+      "identifying_dialogue": [],
+      "allowed_completions": [],
+      "available_seconds": 15.85
+    },
+    "completion_evidence": [],
+    "llm_input": {
+      "system_prompt": "You are the final editor of one audio-description cue. Read the input JSON as evidence. Describe the most useful visible detail that dialogue leaves out. If the same action and object are already described in dialogue, put WAIT in description. Unrelated dialogue leaves the visual draft usable. Rewrite the visual draft as one concise, natural sentence in third person and present tense. Use a visible action or position from the draft and preserve the verb's meaning. When dialogue supplies the speech, give priority to what the person visibly does. Drop secondary details or repeated information. The description may contain at most 12 words. Return a JSON object.\nThe safe narration slot is 15.85 seconds. Keep just the main visible action when time is tight. If it cannot fit, put WAIT in description.\nUse previous_dialogue and earlier prepared AD to follow the scene and prefer a new visible detail. The current draft and identifying_dialogue establish what is visible now. Set an object name from current identifying_dialogue only. Earlier prepared cues are candidates for narration.\nUse the draft's evidence and preserve who does the action. You may change verb inflections. Leave dialogue_reference empty and check for repetition.\nDraft: A person sets a bowl on the table. Dialogue: She sets a bowl on the table. Output: {\"description\":\"WAIT\",\"dialogue_reference\":\"\"}\nDraft: A person lifts a blue bowl from the counter. Dialogue: none. Max words: 5. Output: {\"description\":\"A person lifts a bowl.\",\"dialogue_reference\":\"\"}\nDraft: A child stands beside a bench while a man talks. Dialogue: Please wait. Max words: 8. Output: {\"description\":\"A child stands beside a bench.\",\"dialogue_reference\":\"\"}",
+      "user_prompt": "{\"draft\": \"A hand reaches into the water, touching a large, gelatinous mass of frog eggs in a pond.\", \"max_words\": 12, \"incomplete\": false, \"dialogue\": \"\", \"previous_dialogue\": \"over here. Mass is a big one. That was laid by a big female, maybe a couple of egg masses in there, They don't move a whole lot when they're still in the gelatinous\", \"previous_ad\": \"\", \"current_scene\": {\"id\": 5, \"start\": 56.089, \"end\": 103.67}, \"scene_previous_ads\": [], \"identifying_dialogue\": [], \"allowed_completions\": [], \"available_seconds\": 15.85}",
+      "response_schema": {
+        "type": "object",
+        "properties": {
+          "description": {
+            "type": "string"
+          },
+          "dialogue_reference": {
+            "const": ""
+          }
+        },
+        "required": [
+          "description",
+          "dialogue_reference"
+        ],
+        "additionalProperties": false
+      },
+      "generation": {
+        "context_tokens": 2048,
+        "reasoning_tokens": 0,
+        "final_tokens": 72
+      }
+    },
+    "raw_output": "{\"description\":\"A hand touches a frog egg mass in the pond.\",\"dialogue_reference\":\"\"}",
+    "suggestion": "A hand touches a frog egg mass in the pond.",
+    "rewrite_rejection": "ad_preparer_ungrounded_rewrite",
+    "dialogue_reference": "",
+    "error": null,
+    "description": "",
+    "status": "wait",
+    "hold_reason": "ad_preparer_ungrounded_rewrite",
+    "elapsed_seconds": 5.730321
+  }
+]

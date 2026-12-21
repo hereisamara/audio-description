@@ -1,0 +1,92 @@
+[
+  {
+    "chapter": "From video. To spoken context.",
+    "start_seconds": 0,
+    "end_seconds": 6.58,
+    "voiceover": "A video tells a story. Audio description makes the visual details part of that story."
+  },
+  {
+    "chapter": "Start with the source.",
+    "start_seconds": 6.58,
+    "end_seconds": 12.993,
+    "voiceover": "Start with a video. Keep the original soundtrack, and bring every step into one workspace."
+  },
+  {
+    "chapter": "Run it on your compute.",
+    "start_seconds": 12.993,
+    "end_seconds": 20.773,
+    "voiceover": "Choose your compute device and submit a job. Studio shows the active model profile and tracks its progress."
+  },
+  {
+    "chapter": "Real run. Recorded time.",
+    "start_seconds": 20.773,
+    "end_seconds": 27.353,
+    "voiceover": "The processing wait is skipped here. This CPU run took four minutes, forty-four seconds."
+  },
+  {
+    "chapter": "One workspace. Every stage.",
+    "start_seconds": 27.353,
+    "end_seconds": 33.533,
+    "voiceover": "The finished run brings video, captions, and an inspectable timeline together."
+  },
+  {
+    "chapter": "Find the right moment.",
+    "start_seconds": 33.533,
+    "end_seconds": 42.113,
+    "voiceover": "Move through shots and scene groups. Inspect the detected speech gaps to see where narration can fit."
+  },
+  {
+    "chapter": "Every cue has a trail.",
+    "start_seconds": 42.113,
+    "end_seconds": 51.693,
+    "voiceover": "Open the selected frame, the prompt, and the model response. You can see the evidence behind each proposed description."
+  },
+  {
+    "chapter": "You make the final edit.",
+    "start_seconds": 51.693,
+    "end_seconds": 60.273,
+    "voiceover": "Review the draft against the picture. Adjust its wording and timing, with the preparation context close at hand."
+  },
+  {
+    "chapter": "Compare the work.",
+    "start_seconds": 60.273,
+    "end_seconds": 69.32,
+    "voiceover": "Compare jobs by elapsed time and model profile. The CPU and GPU runs shown here use different configurations."
+  },
+  {
+    "chapter": "Different checks. Clear meaning.",
+    "start_seconds": 69.32,
+    "end_seconds": 77.9,
+    "voiceover": "Speech overlap, narration fit, and semantic agreement answer different questions. Unmeasured scores stay unmeasured."
+  },
+  {
+    "chapter": "Take the result with you.",
+    "start_seconds": 77.9,
+    "end_seconds": 85.013,
+    "voiceover": "Export editable subtitles and a video with your chosen audio mix. Then listen to the result."
+  },
+  {
+    "chapter": "Hear the difference.",
+    "start_seconds": 85.013,
+    "end_seconds": 89.78,
+    "voiceover": "Here is the same moment, before and after audio description."
+  },
+  {
+    "chapter": "Original soundtrack",
+    "start_seconds": 89.78,
+    "end_seconds": 96.38,
+    "voiceover": null
+  },
+  {
+    "chapter": "Generated AD mix",
+    "start_seconds": 96.38,
+    "end_seconds": 102.98,
+    "voiceover": null
+  },
+  {
+    "chapter": "Inspect. Review. Make it accessible.",
+    "start_seconds": 102.98,
+    "end_seconds": 110.513,
+    "voiceover": "From source video to reviewable narration. Explore the demo, inspect the evidence, and export."
+  }
+]

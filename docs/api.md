@@ -100,6 +100,27 @@ curl -fsS "$base/api/jobs/$job_id" | jq '{stage, state, devices, dialogue_ready,
 
 ## Read dialogue and results
 
+### Job comparisons
+
+`GET /api/benchmarks` returns `{"jobs":[...],"note":"..."}`. It combines
+the attributed historical catalog with completed jobs from this Studio.
+Each row has `id`, `label`, `device`, `profile`, `models`, `total_seconds`,
+`duration_seconds`, `shots`, `scenes`, `cues`, and a `stages` array of
+`{name, seconds, device}`. The `quality` object keeps `llm_ad_eval`,
+`detected_speech_overlap_seconds`, and `tts_fit_rate` separate; missing
+measurements are JSON `null`, not zero.
+
+Split-worker runtime includes upstream Whisper processing and downstream AD
+processing. It excludes queue wait. With HTTP TTS, synthesis wall time is
+included in the calling AD stage; the TTS service runs on CPU. Historical
+rows identify their original model profiles. See the
+[measurement definitions](benchmarks/README.md) before comparing hardware.
+
+Native Studio also exposes `GET /api/jobs` and sets `job_history: true` in
+capabilities. Its history lasts for the server session, with stage `pipeline`,
+`complete`, or `failed`; the split-worker database retains persistent history
+and its existing Whisper/AD stage contract.
+
 ### Whisper dialogue
 
 `GET /api/jobs/{job_id}/dialogue` returns HTTP 200 once Whisper writes the

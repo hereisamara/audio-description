@@ -958,6 +958,7 @@ async function followJob(id, openSource = false) {
     el("job-log").textContent = [job.error, job.log].filter(Boolean).join("\n") || "Waiting for output…";
     if (job.state === "finished") {
       await openManifest(job.files);
+      window.dispatchEvent(new Event("studio-job-finished"));
       return;
     }
     if (first && openSource && job.original) await openFiles([job.original]);
@@ -998,7 +999,7 @@ async function generate() {
   } finally {
     running = false;
     updateControls();
-    if (capabilities.split_workers) refreshJobs().catch(errorMessage);
+    if (capabilities.job_history) refreshJobs().catch(errorMessage);
   }
 }
 
@@ -1120,12 +1121,12 @@ async function loadCapabilities() {
     " Model profile " + (modelProfiles[result.profile] || result.profile) + "." + (result.ad_preparer ? " AD preparer enabled." : "") :
     result.detail;
   el("example").hidden = !result.example;
-  el("job-history").hidden = !result.split_workers;
+  el("job-history").hidden = !result.job_history;
   updateControls();
   if (result.split_workers && !result.worker) setTimeout(() => loadCapabilities().catch(errorMessage), 3000);
 }
 loadCapabilities().then(() => {
-  if (capabilities.split_workers) return refreshJobs();
+  if (capabilities.job_history) return refreshJobs();
 }).catch(() => {
   el("worker-info").textContent = "Browser review mode. Start the local server for MP4 export and generation.";
 });

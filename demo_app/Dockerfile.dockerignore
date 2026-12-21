@@ -1,0 +1,15 @@
+**
+!offline_ad_poc/
+!offline_ad_poc/__init__.py
+!offline_ad_poc/tts_client.py
+!demo_app/
+!demo_app/server.py
+!demo_app/benchmarks.py
+!demo_app/web/
+!demo_app/web/**
+!docs/
+!docs/benchmarks/
+!docs/benchmarks/**
+!examples/
+!examples/studio-showcase/
+!examples/studio-showcase/**

@@ -1,0 +1,56 @@
+WEBVTT
+
+00:00:00.380 --> 00:00:05.827
+A video tells a story. Audio description makes the visual details part
+of that story.
+
+00:00:06.960 --> 00:00:12.545
+Start with a video. Keep the original soundtrack, and bring every step
+into one workspace.
+
+00:00:13.373 --> 00:00:20.311
+Choose your compute device and submit a job. Studio shows the active
+model profile and tracks its progress.
+
+00:00:21.153 --> 00:00:26.717
+The processing wait is skipped here. This CPU run took four minutes,
+forty-four seconds.
+
+00:00:27.733 --> 00:00:32.571
+The finished run brings video, captions, and an inspectable timeline
+together.
+
+00:00:33.913 --> 00:00:40.223
+Move through shots and scene groups. Inspect the detected speech gaps to
+see where narration can fit.
+
+00:00:42.493 --> 00:00:50.182
+Open the selected frame, the prompt, and the model response. You can see
+the evidence behind each proposed description.
+
+00:00:52.073 --> 00:00:59.120
+Review the draft against the picture. Adjust its wording and timing,
+with the preparation context close at hand.
+
+00:01:00.653 --> 00:01:08.883
+Compare jobs by elapsed time and model profile. The CPU and GPU runs
+shown here use different configurations.
+
+00:01:09.700 --> 00:01:17.281
+Speech overlap, narration fit, and semantic agreement answer different
+questions. Unmeasured scores stay unmeasured.
+
+00:01:18.280 --> 00:01:24.579
+Export editable subtitles and a video with your chosen audio mix. Then
+listen to the result.
+
+00:01:25.393 --> 00:01:29.123
+Here is the same moment, before and after audio description.
+
+00:01:36.849 --> 00:01:42.817
+A hand holds a cluster of small, dark eggs in water, likely from a frog
+or toad.
+
+00:01:43.360 --> 00:01:49.642
+From source video to reviewable narration. Explore the demo, inspect the
+evidence, and export.

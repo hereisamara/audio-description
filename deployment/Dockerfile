@@ -9,8 +9,9 @@ FROM base AS studio
 RUN micromamba install -y -n base -c conda-forge "python=3.11" "ffmpeg>=6,<8" && \
     micromamba clean --all --yes
 COPY offline_ad_poc/__init__.py offline_ad_poc/job_store.py offline_ad_poc/tts_client.py /app/offline_ad_poc/
-COPY demo_app/server.py /app/demo_app/server.py
+COPY demo_app/server.py demo_app/benchmarks.py /app/demo_app/
 COPY demo_app/web /app/demo_app/web
+COPY docs/benchmarks /app/docs/benchmarks
 EXPOSE 7860
 CMD ["python", "-m", "demo_app.server", "--split-workers", "--host", "0.0.0.0", "--allowed-host", "studio", "--data", "/data"]
 

@@ -63,6 +63,9 @@ from offline_ad_poc.knowledge_db import EvidenceStore
 
 
 class PipelineUnitTests(unittest.TestCase):
+    def test_real_scene_helper_is_present(self) -> None:
+        self.assertTrue((Path(__file__).parents[1] / "offline_ad_poc" / "prepare_real_scene.py").exists())
+
     def test_word_intervals_are_padded_and_merged(self) -> None:
         words = [Word(1.0, 1.3, "hello"), Word(1.5, 1.8, "there")]
         intervals = speech_intervals_from_words(words, duration=5.0, padding=0.1, merge_gap=0.3)

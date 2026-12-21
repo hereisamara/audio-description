@@ -9,6 +9,9 @@ description = "Offline CPU/GPU audio description and review"
 readme = "README.md"
 requires-python = ">=3.10"
 
+[project.scripts]
+llm-ad-eval = "offline_ad_poc.llm_ad_eval:main"
+
 [tool.setuptools]
 packages = ["offline_ad_poc"]
 
