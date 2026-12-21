@@ -2255,6 +2255,15 @@ measured results, and main's four-service implementation are unchanged.
 Publication is on the existing showcase branch; the user retains the PR and
 merge step.
 
+#### README video presentation without UI screenshots
+
+Removed the README's static UI thumbnail and separate evidence screenshot
+at the user's request, retaining the measured-results plots and a prominent
+link to the published YouTube demo. Tested the supplied YouTube iframe through
+GitHub's public Markdown API: it escapes the iframe as text rather than
+rendering a player. Unsupported iframe markup was therefore not added to the
+GitHub README. The showcase guide retains its detailed inspection images.
+
 ## Next experiment order
 
 1. Run the updated event-aware pipeline on Lanta and inspect selected evidence,

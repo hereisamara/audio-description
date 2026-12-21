@@ -17,9 +17,8 @@ For YouTube links → Thai ASR, speaker turns, music labels, and SRT, see the
 
 ## Local Studio
 
-[![Watch AD Review Studio on YouTube](docs/assets/studio-demo-poster.jpg)](https://youtu.be/hk8OWsknyI0)
+**[▶ Watch AD Review Studio Demo · 1 min 51 s, 1080p](https://youtu.be/hk8OWsknyI0)**
 
-[Watch on YouTube · 1 min 51 s, 1080p](https://youtu.be/hk8OWsknyI0) ·
 [Demo captions](docs/assets/studio-demo.vtt) ·
 [Walkthrough and chapter guide](docs/studio-showcase.md)
 
@@ -169,11 +168,6 @@ sequenceDiagram
 Click a VLM marker to inspect the saved prompt, selected frames, and reply.
 The timeline also shows shots, scenes, dialogue, and placed cues. Review the
 draft cues before publishing, especially around missed or overlapping dialogue.
-
-![Studio evidence panel with a selected VLM frame, prompt, and raw response](docs/images/studio-evidence.jpg)
-
-The screenshots use illustrative cue and timing data with public-domain
-Apollo 11 footage digitized by Kipp Teague. [NASA Apollo 11 Video Library](https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/video11.html)
 
 ## Optional models
 
