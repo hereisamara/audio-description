@@ -2,7 +2,7 @@
 
 The demo opens a completed run and provides a local cue editor. You can also
 launch the existing pipeline from the app on a machine with its Conda
-environment and the three checkpoints.
+environment and staged checkpoints.
 
 For a bundled real run and narrated UI demo, see the
 [Studio showcase](../docs/studio-showcase.md). Start a review without model
@@ -60,29 +60,32 @@ The review panel lists the Whisper worker’s runtime separately from the
 AD worker’s runtime, including each stage’s elapsed time and device.
 Choose another port with `STUDIO_PORT=7867` if needed.
 
-The stack has three services and a shared Docker volume named `job-data`.
+The stack has four services and a shared Docker volume named `job-data`.
 
 | Service | Input | Output |
 |---|---|---|
 | `studio` | An uploaded MP4 and the device preference | A media ID, a persistent job ID, job status, and range-streamed results |
 | `whisper` | Job ID and the video already stored on the shared volume | Versioned dialogue, words, speech intervals, and candidate gaps in SQLite, plus the analysis WAV on disk |
 | `ad-maker` | The same stored video, analysis WAV, and dialogue/gaps from SQLite | The usual described MP4, VTT and review artifacts, plus a TTS-compatible narration plan and cue WAVs |
+| `tts` | English or Thai cue text over the internal HTTP API | Mono WAV clips and their measured durations, generated on CPU |
 
 The database is `studio-jobs.sqlite3` on the shared volume. Each
 `dialogue_results` row is linked to the job and its uploaded video.
 Publishing dialogue and queuing AD happen together. The AD worker reads
 that saved result and uses the existing scene analysis, visual review,
-cue preparation, TTS, and scheduling code. A worker interrupted mid-job
+cue preparation and scheduling code, requesting WAV clips from `tts` before
+placing narration. Studio uses the same TTS service for edited English or Thai
+cues. A worker interrupted mid-job
 can be retried after its claim expires. Keep the named volume to preserve
 uploads, dialogue records, and completed results.
 
-Both workers mount the local `models/` directory read-only. In **Auto** mode
+Both workers and TTS mount the local `models/` directory read-only. In **Auto** mode
 the selected device determines the profile.
 
 | Device | Whisper | VLM | Evidence and TTS |
 | --- | --- | --- | --- |
-| CPU | Whisper Tiny English | Qwen3-VL-2B-Instruct Q4_K_M with a Q8_0 vision projector | Up to two frames per window, 384 px maximum edge, MMS-TTS English |
-| NVIDIA CUDA | Whisper Small English | Qwen3-VL-8B-Instruct | Up to six frames at source resolution and two follow-ups, MMS-TTS English. These are the Lanta defaults. |
+| CPU | Whisper Tiny English | Qwen3-VL-2B-Instruct Q4_K_M with a Q8_0 vision projector | Up to two frames per window, 384 px maximum edge; MMS-TTS English on the CPU TTS service |
+| NVIDIA CUDA | Whisper Small English | Qwen3-VL-8B-Instruct | Up to six frames at source resolution and two follow-ups; the Compose TTS service stays on CPU |
 
 Both Qwen profiles use the same prompt and validate the model's event and
 frame IDs before placing narration. They ask for one short sentence and
@@ -101,9 +104,9 @@ Use `docker compose up --build` on CPU. The worker image installs
 On an x86-64 Linux host with NVIDIA support for Docker, start the CUDA
 workers with the [Compose GPU override](../compose.cuda.yaml). Stage
 `whisper-small.en-transformers/`, `Qwen3-VL-8B-Instruct/`, and
-`mms-tts-eng/` in `models/`. Use the
+the English and optional Thai MMS checkpoints in `models/`. Use the
 [Transformers Safetensors checkpoint](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct/tree/main)
-for the 8B model. See the [checkpoint staging command](../README.md#2-stage-offline-assets-on-lanta).
+for the 8B model. See the [checkpoint staging command](../docs/lanta-pipeline.md#2-stage-offline-assets-on-lanta).
 
 ```bash
 docker compose -f compose.yaml -f compose.cuda.yaml up --build
@@ -112,7 +115,10 @@ docker compose -f compose.yaml -f compose.cuda.yaml up --build
 The same Auto selection is available when starting Studio natively in
 a CUDA-enabled Conda environment. Stage the CPU model files as well if
 you want to select CPU or use CPU fallback there. `ASR_MODEL`, `VLM_MODEL`,
-`VLM_MMPROJ`, `VLM_EXECUTABLE`, and `TTS_MODEL` override the paths.
+`VLM_MMPROJ` and `VLM_EXECUTABLE` override the worker paths.
+Compose configures Studio and AD Maker with `TTS_URL=http://tts:7861`.
+Set `TTS_MODEL_EN` and `TTS_MODEL_TH` to override that service's checkpoints.
+Native workers without `TTS_URL` can still use a local `TTS_MODEL`.
 `EVIDENCE_FRAMES`, `EVIDENCE_MAX_EDGE`, and `EVENT_FOLLOWUPS` override the
 Compose worker's visual settings. Both worker images default to four
 OpenMP threads and one OpenBLAS thread per worker.
@@ -125,6 +131,8 @@ direct rewrite without the extra reasoning pass, or use `AD_PREPARER=0`
 to run without the editor.
 
 The existing Slurm launcher remains available on Lanta.
+See the [main quick start](../README.md#quick-start) and
+[TTS API contract](../docs/api.md#tts-service-api) for the four-service setup.
 
 ### Integration interfaces
 
@@ -274,8 +282,10 @@ bash scripts/run_local_compact.sh studio \
   --example "/path/to/extracted-lanta-run"
 ```
 
-Thai audio on macOS uses an installed Thai system voice such as Kanya.
-English uses Samantha on macOS or eSpeak NG if installed. If a cue is too long
+Compose uses the local English and Thai MMS-TTS checkpoints through the TTS
+service. Native Studio can select that service with `--tts-url URL`; without
+it, Thai audio on macOS uses an installed Thai system voice such as Kanya,
+and English uses Samantha or eSpeak NG if installed. If a cue is too long
 even after a moderate speed adjustment, shorten it or edit its timing.
 For server-opened runs such as **Open sample**, Studio reads the original in
 place. Narration preview writes audio mixes only.
@@ -295,7 +305,7 @@ python demo_app/server.py --example outputs/review-studio-example
 ```bash
 docker run --rm -p 127.0.0.1:7860:7860 \
   --mount "type=bind,source=/absolute/path/to/run,target=/example,readonly" \
-  offline-ad-review python server.py --host 0.0.0.0 --example /example
+  offline-ad-review python -m demo_app.server --host 0.0.0.0 --example /example
 ```
 
 ## Generate AD on the app host

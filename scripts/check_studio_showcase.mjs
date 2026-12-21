@@ -27,6 +27,32 @@ try{
   check((await page.locator('#quality-chart').textContent()).includes('100.0%'),'Fit chart failed');
   await page.locator('#quality-metric').selectOption('llm_ad_eval');
   check((await page.locator('#quality-chart').textContent()).includes('2.4 / 5'),'Judge chart failed');
+  const speech=[];
+  if(process.env.CHECK_REMOTE_TTS==='1'){
+    const caps=await page.evaluate(async()=>await(await fetch('/api/capabilities')).json());
+    check(caps.tts_service&&caps.voice&&caps.thai_voice,'Both service voices must be staged');
+    await page.locator('#files').setInputFiles({name:'ad-th.vtt',mimeType:'text/vtt',
+      buffer:Buffer.from('WEBVTT\n\n00:00:18.869 --> 00:00:24.837\nมือข้างหนึ่งกำลังถือไข่กบอยู่ในน้ำ\n')});
+    await page.waitForFunction(()=>tracks.adThai.length===1);
+    await page.evaluate(()=>{document.querySelector('#video').muted=true;document.querySelector('#narration-audio').muted=true});
+    for(const language of ['en','th']){
+      await page.locator('#narration-language').selectOption(language);
+      const responsePromise=page.waitForResponse(r=>r.url().includes('/narration')&&r.request().method()==='POST',{timeout:120000});
+      await page.locator('#generate-audio').click();
+      const response=await responsePromise;const result=await response.json();
+      check(response.ok(),JSON.stringify(result));
+      check(result.voice===('mms-tts-'+(language==='th'?'tha':'eng')),'Wrong service voice');
+      const audio=await page.request.get(new URL(result.url,page.url()).href);
+      check(audio.ok()&&(await audio.body()).length>1000,'Audio mix missing');
+      await page.waitForFunction(()=>!document.querySelector('#generate-audio').disabled);
+      speech.push({language,voice:result.voice});
+    }
+    if(process.env.CHECK_EXPORT_PATH){
+      const downloadPromise=page.waitForEvent('download',{timeout:120000});
+      await page.locator('#export-video').click();
+      const exported=await downloadPromise;await exported.saveAs(process.env.CHECK_EXPORT_PATH);
+    }
+  }
   check(errors.length===0,errors.join('\n'));
-  console.log(JSON.stringify({jobs:result.jobs.length,shots:11,scenes:6,cues:2,errors,subtitleExport:'passed'}));
+  console.log(JSON.stringify({jobs:result.jobs.length,shots:11,scenes:6,cues:2,errors,subtitleExport:'passed',speech}));
 }finally{await browser.close();}

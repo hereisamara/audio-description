@@ -2183,6 +2183,40 @@ files into the shared checkout. GitHub connector PR creation returned 403
 Remaining work: human wording/timing review and a same-profile repeated
 CPU/GPU experiment before asserting hardware speed or AD accuracy.
 
+#### Prepare the showcase branch for a PR into main
+
+Integrated `origin/main` at `4e6c696` into `codex/studio-demo-showcase` and
+resolved the older research branch's conflicts with the current Studio.
+Main's four-service Compose configuration, CPU/CUDA overrides, TTS HTTP
+client/service/model implementation, worker profile selection, and pipeline
+are preserved. The comparison API and plots, native session history, original
+video retention, and completed showcase are additive to that implementation.
+The review Docker image now includes the dependency-free TTS client required
+by main's Studio module; the Compose Studio image includes the comparison
+module and sanitized results catalog.
+
+Kept main's API reference, screenshots, package name, and ignore rules.
+The README combines its current four-service quick start and API links with
+the new demo and measured results. Offline Lanta commands and benchmarks
+remain available in `docs/lanta-pipeline.md` and their existing scripts rather
+than replacing the current Compose instructions. Documentation distinguishes
+the recorded native/local-TTS run from current Compose's separate CPU TTS
+service. The published video and measurements are unchanged.
+
+Validation: all 90 tests passed, including main's TTS tests and two HTTP
+integration checks covering TTS capabilities alongside native history and
+comparisons, plus review availability during a TTS outage. CPU and CUDA
+Compose configurations validate. Both the standalone review image and the
+Compose Studio target build. Browser checks pass for the completed example,
+three comparison jobs, and VTT export. Real existing English and Thai MMS
+checkpoints were exercised through the local TTS service, both through the
+pipeline/client and through Studio's Generate AD audio UI. The reviewed MP4
+export contains two selectable AD audio tracks and English, Thai, combined,
+and dialogue subtitle tracks. No new GPU inference benchmark was run.
+
+This preparation updates the feature branch only. The user will open the PR
+and decide when to merge it into main.
+
 ## Next experiment order
 
 1. Run the updated event-aware pipeline on Lanta and inspect selected evidence,

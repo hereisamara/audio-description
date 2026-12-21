@@ -50,6 +50,9 @@ an Apple M3 Pro using CPU inference. It generated 11 shots, 6 scene groups,
 Qwen3-VL-2B Q4_K_M with a Q8 vision projector, Qwen3-1.7B Q4_K_M cue
 preparation, and MMS-TTS English. Four llama.cpp threads, two 384 px frames
 per window, no visual follow-ups, and zero preparer reasoning tokens were used.
+This recording used native Studio and local Transformers TTS. The current
+four-service Compose setup obtains English and Thai clips from a separate CPU
+TTS service; native Studio supports both local synthesis and `--tts-url`.
 
 Shot detection fell back to OpenCV because PySceneDetect was unavailable.
 Both delivered cues used fallback wording. The opening's “window” is unsupported
