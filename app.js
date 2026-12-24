@@ -34,17 +34,29 @@ function ask(text = '') {
   show(el('h1', {}, 'Audio review'), el('p', {}, 'This review is by invitation. Type the code you were given.'), f, msg); inp.focus();
 }
 function enter(m) { me = m; const o = read(); ans = o.answers || {}; me.finished = o.finished || null; write(); me.finished ? thanks() : welcome(); }
+// The how-to video is 7 MB, so it loads only when someone presses play.
+function howTo() {
+  const urls = []; let alive = true; const img = el('img', { alt: '', width: '960', height: '579' }), label = el('span', {}, '▶ Play the video (2 min 30 s, with sound)'), msg = el('p', { class: 'err', role: 'alert' });
+  const get = async (ref, type) => { const u = await media(ref, type); if (!alive) { URL.revokeObjectURL(u); throw new Error('left'); } urls.push(u); return u; };
+  get(me.howto.poster, 'image/jpeg').then(u => { img.src = u; }).catch(() => {});
+  const b = el('button', { class: 'video', onclick: async () => { b.disabled = true; label.textContent = 'Loading the video…'; msg.textContent = '';
+    try { const v = el('video', { controls: true, playsinline: true, src: await get(me.howto.video, 'video/mp4'), 'aria-label': 'How to review one item' }); b.replaceWith(v); v.focus(); v.play().catch(() => {}); }
+    catch { if (alive) { b.disabled = false; label.textContent = '▶ Play the video'; msg.textContent = 'The video did not load. Check your connection and try again.'; } } } }, img, label);
+  return [el('section', {}, el('h2', {}, 'Watch: how to review one item'), b, msg), () => { alive = false; urls.forEach(u => URL.revokeObjectURL(u)); }];
+}
 function welcome() {
-  const d = doneCount();
+  const d = doneCount(), [video, stop] = me.howto ? howTo() : [null, () => {}];
   show(el('h1', {}, 'Who is speaking: the narrator or the original show?'),
     !storeOk && el('p', { class: 'warn' }, 'This browser is blocking storage, so your progress can’t be saved. Please use a normal window, not a private one.'),
     el('p', {}, 'These are short clips from a Thai children’s drama that has audio description (AD). In AD, a narrator describes what is on screen for people who can’t see it. Our automatic labels were unsure about these moments, so we need a person to listen.'),
+    video,
     el('h2', {}, 'What to do'),
     el('ul', {}, el('li', {}, 'Play the clip. Listen to the shaded part.'), el('li', {}, 'Press ', el('b', {}, 'AD'), ' for the narrator, ', el('b', {}, 'Original'), ' for the show’s own dialogue or song, or ', el('b', {}, 'Noise'), ' if there are no real words, or the word is a repeat.'), el('li', {}, 'If the speaker changes inside the shaded part, mark the moment and label each piece.'), el('li', {}, 'If you’re okay with it, write the correct words and a short explanation.'), el('li', {}, 'At the end, the page downloads a file with your answers. Send that file to the person who invited you.')),
     el('p', {}, `You have ${me.items.length} items${d ? `, and ${d} ${d === 1 ? 'is' : 'are'} done` : ''}.`),
     el('p', {}, el('b', {}, 'You can stop and come back. '), 'Your progress is saved only in this browser, so use the same device and browser and type your code again. Clearing your browser data deletes it, and some browsers remove it after about a week, so please finish within a few days.'),
     el('div', { class: 'box' }, el('h3', {}, 'What is recorded'), el('p', {}, 'Your answers file contains your reviewer number (', el('b', {}, me.reviewer), '), your answers and notes, and when you made them. The person who invited you knows whose number it is. They use the file to compare answers and to ask you about one if needed. This page doesn’t send your answers anywhere, so nobody sees them until you send the file. The page is hosted by GitHub, which can log visits, including IP addresses.'), el('p', {}, 'The clips are for this review only. Please don’t copy or share them, or pass on your code.')),
     el('button', { class: 'pri', onclick: () => { const n = me.items.findIndex(i => !isDone(ans[i.id])); n < 0 ? finish() : item(n); } }, d ? 'Continue' : 'Start'));
+  cleanup = stop;
 }
 
 function item(n) {
